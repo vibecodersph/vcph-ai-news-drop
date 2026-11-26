@@ -2,7 +2,7 @@
 
 Research and brainstorm, 2026-11-26. Everything below was measured on this PC that day, or is cited from the linked source. Where a number is a third-party guideline rather than an official limit, it says so.
 
-> **Same-day update.** Viron rejected the AI-animated poster as weird and asked for a code-drawn, stripe-first GIF. That is now the format of record: [`format-attract-mode.md`](format-attract-mode.md). The findings below still hold for GPT Image 2.6's native GIF, and they are the reason the motion moved into code. `gif_loop.py` stays as the tool for any native GIF that still needs colour matching and a closed loop.
+> **Same-day update.** Three directions were tried on 2026-11-26. The AI-animated poster drifted. The code-drawn arcade screen had no character and was rejected. The format that stands is the native sprite strip: a game character drawn in panels by GPT Image 2.6 and returned as a GIF. See [`format-mascot-strip.md`](format-mascot-strip.md). The measurements below still explain the limits of the native GIF.
 
 ## Verdict in one paragraph
 

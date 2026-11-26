@@ -1,3 +1,5 @@
+# ARCHIVED 2026-11-26. Viron rejected the typographic arcade screen.
+# The GIF lane is the native sprite strip: docs/format-mascot-strip.md.
 #!/usr/bin/env python
 """ATTRACT MODE: a code-drawn arcade-screen GIF for the Vibe Coders PH drop.
 
@@ -390,6 +392,7 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
 
 
 

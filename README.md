@@ -17,8 +17,8 @@ Secrets stay in `C:\Users\viron\.hermes\.env` until the Hermes paths are retired
 ## The three formats
 
 1. **Still poster** (the proven one). GPT Image 2.6 Sunburst draws the whole 1536x1920 card, words baked in. Code adds only the wordmark. This is what the daily engine posts.
-2. **ATTRACT MODE** (the GIF). A code-drawn arcade screen: bone marquee, magenta stripes, a loading bar that becomes the story, a spinning token, and the VCPH mark composited in code. Built by `scripts/attract_mode.py` from a small copy file, 900x1125 and about 1.2 MB. This replaced the AI-animated poster, which drifted and looked weird. Guide: [`docs/format-attract-mode.md`](docs/format-attract-mode.md).
-3. **Inbound take** (new). Viron drops a link. We pull the facts, find the Filipino builder angle, and make a poster or an ATTRACT MODE screen plus caption and first comment in the Page's voice.
+2. **MASCOT STRIP** (the GIF). A native GPT Image 2.6 sprite strip: the diamond-headed mascot running through a striped platformer level, returned by the API as an animated GIF. Six panels go in, the true cycle comes out (the first cut was four poses). Pillow only stamps the wordmark. Guide: [`docs/format-mascot-strip.md`](docs/format-mascot-strip.md).
+3. **Inbound take** (new). Viron drops a link. We pull the facts, find the Filipino builder angle, and make a poster or a mascot strip plus caption and first comment in the Page's voice.
 
 The full reasoning, the measured limits of GIF output, and the format decision are in [`docs/2026-11-26-gif-and-model-research.md`](docs/2026-11-26-gif-and-model-research.md).
 
@@ -26,18 +26,18 @@ The full reasoning, the measured limits of GIF output, and the format decision a
 
 **Add this folder as a DSH workspace.** The project list is owned by the running app, so this folder has to be opened once: workspace switcher, open folder, `C:\Users\viron\projects\vcph-ai-news-drop`.
 
-**Make an ATTRACT MODE GIF:**
+**Make a MASCOT STRIP GIF:**
+
+1. Generate the strip with `gpt-image-2.6-sunburst`, `768x960`, `quality high`, `output_format gif`, `frame_count 6`. The prompt template is in `editions\2026-11-26-mascot-run\prompt.md`.
+2. Check the panels for repeats and cut to the true cycle.
+3. Stamp the wordmark and write the MP4:
 
 ```powershell
 $py = "C:\Users\viron\projects\carousel-app\.venv\Scripts\python.exe"
-& $py scripts\attract_mode.py `
-    --copy editions\2026-11-27-<slug>\copy.json `
-    --gif editions\2026-11-27-<slug>\poster.gif `
-    --mp4 editions\2026-11-27-<slug>\poster.mp4 `
-    --poster editions\2026-11-27-<slug>\poster.png
+& $py scripts\gif_loop.py --gif raw.gif --out poster.gif `
+    --logo assets\vibecodersph_logo.png --logo-mode light --logo-width 0.30 `
+    --no-colour-match --no-close --mp4 poster.mp4 --repeat 4
 ```
-
-Copy `editions\2026-11-26-attract-mode\copy.json` as the starting point.
 
 **Make a still poster:** load the `deadpan-poster` skill and follow it. Model pin is `gpt-image-2.6-sunburst`.
 
@@ -60,5 +60,6 @@ scripts/             gif_loop.py and future tools
 ## Open decisions
 
 - **Which engine owns the daily slot.** The Hermes-era `vcphos` task and `~/.hermes` state are still the production path. Moving the run itself into DSH is a separate, bigger job than moving the workspace.
-- **GIF cadence.** Recommendation: GIF when the premise is physical, still when it is a number or a verdict. Not every day.
+- **The character.** The diamond-headed mascot is new. It needs a name, and a decision on whether it appears on every drop or only on the GIF lane.
+- **GIF cadence.** The mascot strip is the game lane. The still poster stays for stories that need one specific object or a number.
 - **Instagram.** It needs the MP4 twin; there is no direct GIF upload to the feed.

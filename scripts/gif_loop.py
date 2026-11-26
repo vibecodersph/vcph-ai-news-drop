@@ -189,6 +189,7 @@ def main() -> int:
     parser.add_argument("--mp4", type=Path, help="also write a 1080x1350 H.264 clip")
     parser.add_argument("--repeat", type=int, default=3, help="loops inside the MP4")
     parser.add_argument("--no-colour-match", action="store_true", help="skip frame colour normalisation")
+    parser.add_argument("--no-close", action="store_true", help="do not append frame one (the sequence already loops)")
     args = parser.parse_args()
 
     frames, duration = load_frames(args.gif)
@@ -206,7 +207,8 @@ def main() -> int:
         frames = [overlay_logo(f, logo, args.logo_width, args.logo_margin, args.logo_mode) for f in frames]
 
     # Close the loop by returning to the opening frame.
-    frames.append(frames[0])
+    if not args.no_close:
+        frames.append(frames[0])
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     if logo:
@@ -223,5 +225,6 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
 
 

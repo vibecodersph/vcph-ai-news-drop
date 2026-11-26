@@ -36,18 +36,19 @@ The proven path, still the default.
 5. Overlay the wordmark, no plate and no full-width gradient. Only a faint glow behind the mark.
 6. Read every word against the whitelist. Check the 320px thumbnail. Then caption and first comment.
 
-## Lane B. ATTRACT MODE (the GIF)
+## Lane B. MASCOT STRIP (the GIF)
 
-The GIF is **drawn in code**, not animated by an image model. Read [`docs/format-attract-mode.md`](docs/format-attract-mode.md) first.
+Native GPT Image 2.6, not a renderer. Read [`docs/format-mascot-strip.md`](docs/format-mascot-strip.md).
 
-1. Use it when the story is a verdict or a stance that fits three short lines. Cost, limits, credits, queues, access. Not for a story that needs one specific object.
-2. Write the copy file: `kicker`, three headline lines of 10 characters or fewer, `sub`, `note`, `issue`.
-3. Render: `python scripts/attract_mode.py --copy <slug>/copy.json --gif poster.gif --mp4 poster.mp4 --poster poster.png`.
-4. Check the still at 320 px, then check the loop by eye. The motion is the scan line, the caution band, the loading bar, the credit flip, the spinning token and the blink. Nothing else should move.
-5. Never animate the background or add a wide sweep. That is what turned a 1.2 MB GIF into a 10 MB one.
-6. The GIF goes to Facebook, X, Discord and Telegram. The MP4 goes to Instagram.
+1. The character is the diamond-headed mascot: glossy magenta diamond head, two white eyes, black body, white gloves and boots. Keep it consistent.
+2. Write the strip prompt as a **grid**: 3 columns by 2 rows, six equal panels, read left to right then top to bottom. Name the character, the stage, the camera, and one sentence per panel. Say "only the legs and arms move" and "the character stands in the exact centre of each panel". Four colours only. No text, no logo, no UI.
+3. Generate: `gpt-image-2.6-sunburst`, `768x960`, `quality high`, `output_format gif`, `frame_count 6`, `frame_duration_ms 150`.
+4. **Check the panels for repeats.** Six panels usually means four or five unique poses. Compare them and cut to the true cycle before making the GIF.
+5. Stamp the wordmark only: `scripts/gif_loop.py --logo ... --logo-mode light --logo-width 0.30 --no-colour-match --no-close --mp4 ... --repeat 4`.
+6. Gate it: character readable at 320 px, no cropped limbs, no stutter at the loop, no text or grain in the art.
+7. The GIF goes to Facebook, X, Discord and Telegram. The MP4 goes to Instagram.
 
-Do not let an image model draw the screen, the type, or the logo. The only raster in the frame is the VCPH diamond, composited in code with Pillow.
+Nine frames at 768x960 is accepted by the API but comes back cropped and washed. Do not use it.
 
 ## Lane C. Inbound take
 
@@ -105,7 +106,9 @@ Pillow lives in `C:\Users\viron\projects\carousel-app\.venv\Scripts\python.exe`.
 ## Known traps
 
 - GPT Image 2.6 GIF is a sprite sheet, not video. Six frames is the practical ceiling at poster-ish sizes, and the sheet must stay under 3840 px on its longest edge. Two- and four-frame requests do not buy a bigger frame; the packer still reserves four columns.
-- The model drifts the global tint between frames. Without `gif_loop.py` the loop flickers.
-- Frame six never exactly equals frame one. `gif_loop.py` appends frame one to close it.
+- Six panels rarely contain six unique poses. Compare them pairwise and cut to the real cycle before shipping.
+- Nine frames at 768x960 passes the API and fails the eye: cropped character, washed stripes.
+- The model drifts the global tint between frames. Check the loop before calling it done.
+- Frame six never exactly equals frame one. Either trim to the cycle or let `gif_loop.py` append frame one.
 - Instagram will not take a GIF in the feed. Post the MP4.
 - Facebook treats a GIF post as a photo, not a video, in some surfaces. Watch the reach before betting a slot on it.
