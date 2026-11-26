@@ -36,17 +36,18 @@ The proven path, still the default.
 5. Overlay the wordmark, no plate and no full-width gradient. Only a faint glow behind the mark.
 6. Read every word against the whitelist. Check the 320px thumbnail. Then caption and first comment.
 
-## Lane B. GIF v2
+## Lane B. ATTRACT MODE (the GIF)
 
-Only when the premise is **physical**: something moves, turns, opens, drops, queues or blinks. A number or a verdict stays a still card.
+The GIF is **drawn in code**, not animated by an image model. Read [`docs/format-attract-mode.md`](docs/format-attract-mode.md) first.
 
-1. Same story rules as Lane A.
-2. Write a **six-frame script**, one line per frame, naming the only thing that changes and what returns to its start on frame six. Motion must be small and mechanical. Big rotations destroy the subject and the loop.
-3. Generate: `gpt-image-2.6-sunburst`, `768x960` (4:5) or `768x1152` (2:3), `quality medium` or `high`, `output_format gif`, `frame_count 6`, `frame_duration_ms 200`. These are near the measured ceiling. Do not ask for 1024 frames or nine frames, they fail.
-4. Keep the headline static in the scene. Text survives small motion and breaks on big motion.
-5. Run `scripts/gif_loop.py` with the logo and `--mp4`. It colour-matches the frames, closes the loop and writes the Instagram twin.
-6. Check the loop by eye at 320px. One clear action, no flicker, no seam.
-7. Publish the GIF to Facebook, X, Discord and Telegram, and the MP4 to Instagram.
+1. Use it when the story is a verdict or a stance that fits three short lines. Cost, limits, credits, queues, access. Not for a story that needs one specific object.
+2. Write the copy file: `kicker`, three headline lines of 10 characters or fewer, `sub`, `note`, `issue`.
+3. Render: `python scripts/attract_mode.py --copy <slug>/copy.json --gif poster.gif --mp4 poster.mp4 --poster poster.png`.
+4. Check the still at 320 px, then check the loop by eye. The motion is the scan line, the caution band, the loading bar, the credit flip, the spinning token and the blink. Nothing else should move.
+5. Never animate the background or add a wide sweep. That is what turned a 1.2 MB GIF into a 10 MB one.
+6. The GIF goes to Facebook, X, Discord and Telegram. The MP4 goes to Instagram.
+
+Do not let an image model draw the screen, the type, or the logo. The only raster in the frame is the VCPH diamond, composited in code with Pillow.
 
 ## Lane C. Inbound take
 

@@ -2,6 +2,8 @@
 
 Research and brainstorm, 2026-11-26. Everything below was measured on this PC that day, or is cited from the linked source. Where a number is a third-party guideline rather than an official limit, it says so.
 
+> **Same-day update.** Viron rejected the AI-animated poster as weird and asked for a code-drawn, stripe-first GIF. That is now the format of record: [`format-attract-mode.md`](format-attract-mode.md). The findings below still hold for GPT Image 2.6's native GIF, and they are the reason the motion moved into code. `gif_loop.py` stays as the tool for any native GIF that still needs colour matching and a closed loop.
+
 ## Verdict in one paragraph
 
 **A GIF version of the drop is possible and good.** GPT Image 2.6 generates real animated GIFs natively, and the six-frame ceiling is enough for one clear physical gag. But it is a *different format*, not a higher-fidelity poster: the practical frame is `768x960` or `768x1152`, the motion is stepped like stop-motion, and only small movements survive. The right rule is editorial, not technical. **If the premise is physical, make the GIF. If the premise is a number or a verdict, keep the still poster.** The still stays at 1536x1920 where the type is sharp.

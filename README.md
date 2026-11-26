@@ -17,8 +17,8 @@ Secrets stay in `C:\Users\viron\.hermes\.env` until the Hermes paths are retired
 ## The three formats
 
 1. **Still poster** (the proven one). GPT Image 2.6 Sunburst draws the whole 1536x1920 card, words baked in. Code adds only the wordmark. This is what the daily engine posts.
-2. **GIF v2** (new). The same deadpan premise as a 768x960, 6-frame looping GIF from GPT Image 2.6, colour-matched and loop-closed by `scripts/gif_loop.py`. For Facebook, X, Discord and Telegram. Instagram gets the MP4 twin.
-3. **Inbound take** (new). Viron drops a link. We pull the facts, find the Filipino builder angle, and make a poster or GIF plus caption and first comment in the Page's voice.
+2. **ATTRACT MODE** (the GIF). A code-drawn arcade screen: bone marquee, magenta stripes, a loading bar that becomes the story, a spinning token, and the VCPH mark composited in code. Built by `scripts/attract_mode.py` from a small copy file, 900x1125 and about 1.2 MB. This replaced the AI-animated poster, which drifted and looked weird. Guide: [`docs/format-attract-mode.md`](docs/format-attract-mode.md).
+3. **Inbound take** (new). Viron drops a link. We pull the facts, find the Filipino builder angle, and make a poster or an ATTRACT MODE screen plus caption and first comment in the Page's voice.
 
 The full reasoning, the measured limits of GIF output, and the format decision are in [`docs/2026-11-26-gif-and-model-research.md`](docs/2026-11-26-gif-and-model-research.md).
 
@@ -26,13 +26,18 @@ The full reasoning, the measured limits of GIF output, and the format decision a
 
 **Add this folder as a DSH workspace.** The project list is owned by the running app, so this folder has to be opened once: workspace switcher, open folder, `C:\Users\viron\projects\vcph-ai-news-drop`.
 
-**Make a GIF from a premise:**
+**Make an ATTRACT MODE GIF:**
 
 ```powershell
 $py = "C:\Users\viron\projects\carousel-app\.venv\Scripts\python.exe"
-& $py scripts\gif_loop.py --gif raw.gif --out editions\2026-11-27-<slug>\poster.gif `
-    --logo assets\vibecodersph_logo.png --mp4 editions\2026-11-27-<slug>\poster.mp4
+& $py scripts\attract_mode.py `
+    --copy editions\2026-11-27-<slug>\copy.json `
+    --gif editions\2026-11-27-<slug>\poster.gif `
+    --mp4 editions\2026-11-27-<slug>\poster.mp4 `
+    --poster editions\2026-11-27-<slug>\poster.png
 ```
+
+Copy `editions\2026-11-26-attract-mode\copy.json` as the starting point.
 
 **Make a still poster:** load the `deadpan-poster` skill and follow it. Model pin is `gpt-image-2.6-sunburst`.
 
