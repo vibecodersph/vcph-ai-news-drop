@@ -100,6 +100,10 @@ The finished, corrected loop is [`proof/2026-11-26-free-loop.gif`](proof/2026-11
 
 Measured output on Test B: **726 KB GIF** (7 frames, 200 ms) and **1.04 MB MP4**. Both under every platform cap below.
 
+The seam is verified, not assumed. Mean pixel difference between the first and last frame is **0.0**; each source frame differs from frame one by about **2.4/255**, which is the motion plus the tint correction. The seven frames side by side:
+
+![Loop contact sheet](proof/2026-11-26-free-loop-contact-sheet.png)
+
 ## 6. Platform reality
 
 Third-party platform guides, not official docs. Treat the numbers as working limits to validate with a real post.
