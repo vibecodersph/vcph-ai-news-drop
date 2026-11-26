@@ -1,0 +1,11 @@
+# Working files
+.tmp/
+*.pyc
+__pycache__/
+
+# Secrets never live here
+.env
+*.env
+
+# Big source media stays out until it is a published asset
+*.b64
