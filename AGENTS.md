@@ -36,17 +36,18 @@ The proven path, still the default.
 5. Overlay the wordmark, no plate and no full-width gradient. Only a faint glow behind the mark.
 6. Read every word against the whitelist. Check the 320px thumbnail. Then caption and first comment.
 
-## Lane B. MASCOT STRIP (the GIF)
+## Lane B. SPRITE STRIP (the GIF)
 
-Native GPT Image 2.6, not a renderer. Read [`docs/format-mascot-strip.md`](docs/format-mascot-strip.md).
+Native GPT Image 2.6, reference-conditioned, no animation code. Read [`docs/format-sprite-strip.md`](docs/format-sprite-strip.md).
 
-1. The character is the diamond-headed mascot: glossy magenta diamond head, two white eyes, black body, white gloves and boots. Keep it consistent.
-2. Write the strip prompt as a **grid**: 3 columns by 2 rows, six equal panels, read left to right then top to bottom. Name the character, the stage, the camera, and one sentence per panel. Say "only the legs and arms move" and "the character stands in the exact centre of each panel". Four colours only. No text, no logo, no UI.
-3. Generate: `gpt-image-2.6-sunburst`, `768x960`, `quality high`, `output_format gif`, `frame_count 6`, `frame_duration_ms 150`.
-4. **Check the panels for repeats.** Six panels usually means four or five unique poses. Compare them and cut to the true cycle before making the GIF.
-5. Stamp the wordmark only: `scripts/gif_loop.py --logo ... --logo-mode light --logo-width 0.30 --no-colour-match --no-close --mp4 ... --repeat 4`.
-6. Gate it: character readable at 320 px, no cropped limbs, no stutter at the loop, no text or grain in the art.
-7. The GIF goes to Facebook, X, Discord and Telegram. The MP4 goes to Instagram.
+1. The cast is in `editions/2026-11-26-coder-run/cast.png`: tarsier, coder girl, masked fighter, CRT robot. The coder girl is the protagonist.
+2. Crop the character. Do not describe the character from text alone; the strip will lose the face and clothes.
+3. Call `POST /v1/images/edits` with the cropped character as `image`, `model=gpt-image-2.6-sunburst`, `size=768x960`, `quality=high`, `output_format=gif`, `frame_count=6`, and the strip prompt from `editions/2026-11-26-coder-run/prompt.md`. Change only the action, not the stage.
+4. **Check the loop.** Frame six against frame one must sit in the same difference range as the other transitions. If it spikes, trim to the true cycle.
+5. **Fix drifted colour only.** If a stripe comes back in the wrong hue, remap that one hue. Do not touch the art.
+6. Stamp the wordmark only: `scripts/gif_loop.py --logo ... --logo-mode light --logo-width 0.26 --no-colour-match --no-close --mp4 ... --repeat 4`.
+7. Gate it: character readable at 320 px, full body, no cropped limbs, clean loop, no text in the art.
+8. The GIF goes to Facebook, X, Discord and Telegram. The MP4 goes to Instagram.
 
 Nine frames at 768x960 is accepted by the API but comes back cropped and washed. Do not use it.
 
