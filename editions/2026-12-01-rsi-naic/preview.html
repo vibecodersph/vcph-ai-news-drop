@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loop o komite? - VCPH draft</title>
+<style>
+:root{--ink:#111014;--bone:#f1ece2;--mag:#e6007e;--grey:#6f6a73}
+*{box-sizing:border-box} body{margin:0;background:#0b0a0d;color:var(--bone);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+.kicker{font-family:Consolas,monospace;font-size:12px;letter-spacing:.18em;color:var(--mag);text-transform:uppercase}
+h1{font-family:Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(38px,6vw,72px);line-height:.95;margin:8px 0 6px;text-transform:uppercase}
+.dek{font-family:Consolas,monospace;font-size:14px;color:#b9b3a9;margin-bottom:28px}
+.posters{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0 40px}
+.posters figure{margin:0} .posters img{width:100%;display:block;border:1px solid #2a2630}
+figcaption{font-family:Consolas,monospace;font-size:12px;color:var(--grey);padding-top:8px}
+.essay{max-width:720px;font-size:19px} .essay p{margin:0 0 18px}
+.essay p:first-of-type::first-letter{font-size:64px;float:left;line-height:.9;padding:6px 8px 0 0;color:var(--mag)}
+.comment{max-width:720px;margin-top:48px;border-top:1px solid #2a2630;padding-top:24px}
+.comment pre{white-space:pre-wrap;font-family:Consolas,monospace;font-size:13px;color:#c9c3b9;background:#141218;padding:18px;border:1px solid #2a2630}
+.meta{font-family:Consolas,monospace;font-size:12px;color:var(--grey);margin-top:32px}
+a{color:var(--mag)}
+@media(max-width:760px){.posters{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="kicker">Vibe Coders PH // draft, not posted</div>
+<h1>Loop o komite?</h1>
+<div class="dek">RSI at ang National AI Council. Facebook essay + two poster options.</div>
+<div class="posters">
+<figure><img src="poster-editorial.png" alt="Editorial poster: twelve empty chairs and a glowing loop"><figcaption>A. Editorial cover. GPT Image 2.6 Sunburst.</figcaption></figure>
+<figure><img src="poster-cover.png" alt="Magazine cover: invented official facing the loop"><figcaption>B. Magazine cover. Gemini Nano Banana 2.1.</figcaption></figure>
+</div>
+<div class="essay">
+<p>Habang ang Google ay may AI na tumutulong mag-improve sa sarili niya, ang Pilipinas ay may bagong 12-seat na council. Pareho silang totoo. Hindi lang pareho ang bilis.</p>
+<p>Noong weekend, sinabi ni Koray Kavukcuoglu, ang head ng Google DeepMind, sa Financial Times na ang mabilis na paglakas ng Gemini ay hindi lang dahil sa chips o data. Malaking parte ng improvement, sabi niya, ay galing sa recursive self-improvement o RSI. Ito ang proseso kung saan ang AI ay tumutulong magdesign, magtrain, magdebug, at magevaluate ng susunod na AI.</p>
+<p>Apat na bagong Gemini model ang inilabas nila sa ilang buwan. Argon. Carbon. Hydrogen. Neon. Ang Neon, na lumabas noong November, ang tinawag niyang pinaka-encouraging. Hindi raw ito basta hype. &quot;The early signals are very strong,&quot; sabi niya.</p>
+<p>Hindi ito Skynet. Sinabi niya mismo na hindi nila bibitawan ang human oversight. Tao pa rin ang may hawak ng dial. Pero ang bilis ng ikot, galing na sa makina.</p>
+<p>Noong November 12, two and a half weeks bago ang interview, pumirma si President Marcos ng Executive Order 131. In-adopt nito ang AI Governance Framework at ginawa ang National AI Council.</p>
+<p>Twelve seats. Nakaupo ang Executive Secretary bilang chair, ang DEPDev Secretary bilang vice chair at secretariat. Members ang mga secretary ng DICT, DOST, DTI, Finance, DepEd, DOLE, at DBM, kasama ang CHED chair at TESDA director general, at isang private-sector representative.</p>
+<p>Hindi maliit ang trabaho sa papel. Coordinating the framework. Aligning the working groups. Recommending legislation. Protecting workers and learners affected by AI. Five working groups ang nakasaad, institutions, data and R&amp;D, capabilities, infrastructure, at demand generation. Quarterly report sa President. Review every two years.</p>
+<p>That is a real start. It is also a lineup, not a loop.</p>
+<p>Ang lineup ay hanay ng principals na nagme-meeting, nag-a-approve ng minutes, at humihingi ng update. Ang loop ay sistema na nagko-convert ng talent papuntang product, product papuntang data, data papuntang better model, at better model papuntang mas maraming talent.</p>
+<p>RSI is a loop inside a lab. The National AI Council is a lineup inside the Palace.</p>
+<p>Hindi natin kayang habulin ang Google. Wala tayo sa compute, capital, at frontier labs na kailangan para gawin ang susunod na Gemini. Pero hindi iyon ang tanong para sa Pilipinas. Ang tanong, may sarili ba tayong bahagi ng loop na pinapabilis ng Gemini?</p>
+<p>Sa ngayon, most Filipino builders rent the loop. Foreign APIs. Foreign clouds. Foreign models. We annotate data for foreign systems. The productivity gain is real. Pero the dependence compounds. Much of every peso we spend on tokens funds someone else&#x27;s next model. Depending on the terms, the data we upload can train someone else&#x27;s system.</p>
+<p>Hindi ito dahilan para tumigil sa paggamit ng AI. Dahilan ito para maging deliberate sa ginagawa natin dito.</p>
+<p>Alam ito ng framework. Enabling resources. Infrastructure. Data. R&amp;D. Capabilities. Demand generation. Ang problema, ang funding. Sa EO 131, ang initial implementation ay charged sa &quot;current and available appropriations.&quot; Walang bagong budget line. Walang number. Interim secretariat ang DEPDev. Kaya nga ang headline ng Manila Times column ni Al Vitangcol III noong November 28 ay &quot;Another council, the same Cabinet members.&quot; Harsh, pero tama ang warning.</p>
+<p>So what should the council do in its first 100 days? Hindi listening tour. Five boring, testable things.</p>
+<p>First, publish a baseline. Every AI system the government already uses, who owns it, what data it touches, and how it is evaluated. You cannot govern what you cannot see.</p>
+<p>Second, stand up a compute and evaluation facility that Filipino startups, universities, and government teams can actually use. Not a study. Not a memorandum. A place with GPUs, power, and staff where a local team can fine-tune and red-team an open model.</p>
+<p>Third, change procurement. Any AI system bought by government should be auditable. For high-stakes decisions, open weights or a reproducible evaluation should be the default, not a nice-to-have. If we cannot inspect it, we should not use it to decide who gets a scholarship or who gets flagged for fraud.</p>
+<p>Fourth, put money behind the worker transition. The EO mentions workers and learners. BPO, content, and entry-level coding are the most exposed. A council that only writes guidelines for them is not protecting them.</p>
+<p>Fifth, set one public test. Within 12 months, can a Filipino team train or evaluate a frontier-class open model on government-supported compute? If the answer is no, the council is not yet an AI strategy. It is a meeting calendar.</p>
+<p>Fair counterpoint. A council is the right first instrument. RSI raises coordination problems that no single agency owns. Safety, standards, procurement, labor, education, infrastructure. Without a council, every agency buys its own chatbot, every school invents its own rules, and no one owns the risk. The council is necessary. It is not sufficient.</p>
+<p>The deeper point is speed. RSI compresses the time between model generations. Government moves in budget cycles and quarterly reports. If the loop keeps accelerating, the gap between the labs and the state is not a gap in intelligence. It is a gap in iteration speed.</p>
+<p>The council cannot match that speed. But it can shorten our own loop. Talent to product. Product to revenue. Revenue to more talent. That is the only loop we can control.</p>
+<p>Kaya ang tanong ko sa NAIC, hindi kung sino ang nakaupo. Ang tanong, may mailalagay ba kayong compute, pera, at tao na magpapabilis sa amin bago pa lumipad ang AI sa sarili niyang bilis?</p>
+<p>Kung puro upuan ang lineup, mananalo ang loop.</p>
+</div>
+<div class="comment"><div class="kicker">First comment</div><pre>Sources for the essay.
+
+1. Financial Times, &quot;Google DeepMind chief says recent leap in AI capabilities is from self-improvement&quot; (interview with Koray Kavukcuoglu)
+https://app.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1
+
+2. Digital Today, &quot;Tech Insight: Gemini&#x27;s recent performance leap driven by AI self-improvement&quot; (Nov 29, 2026)
+https://www.digitaltoday.co.kr/en/view/132141/tech-insight-geminis-recent-performance-leap-driven-by-ai-self-improvement
+
+3. Yonhap, interview report (Nov 30, 2026, Korean)
+https://www.yna.co.kr/view/AKR20261130023600009
+
+4. Official Gazette, Executive Order No. 131, s. 2026, &quot;Adopting the Artificial Intelligence Governance Framework and Creating the National Artificial Intelligence Council&quot; (signed Nov 12, 2026)
+https://www.officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/
+
+5. Official Gazette, EO 131 full PDF
+https://www.officialgazette.gov.ph/downloads/2026/11nov/20261112-EO-131-FRM-1.pdf
+
+6. The Manila Times, Al Vitangcol III, &quot;NAIC: Another council, the same Cabinet members&quot; (Nov 28, 2026)
+https://www.manilatimes.net/2026/11/28/opinion/columns/naic-another-council-the-same-cabinet-members/2479091
+
+7. Department of Labor and Employment, &quot;DOLE to help protect workers, build AI-ready workforce under national governance framework&quot; (Nov 20, 2026)
+https://dole.gov.ph/news/dole-to-help-protect-workers-build-ai-ready-workforce-under-national-governance-framework/
+
+8. Google Antigravity blog, Gemini 4 Neon
+https://antigravity.google/blog/gemini-4-neon-in-google-antigravity
+
+Notes. RSI does not mean autonomous takeover. Kavukcuoglu said Google would not relinquish human oversight. The essay&#x27;s numbers follow the EO text. The Manila Times line is a quote from an opinion column, not a news finding.
+
+Ano ang uunahin niyo sa first 100 days ng NAIC? Sagot sa comments.
+
+Written with DeepSeek V4.1 Flash. Posters generated with GPT Image 2.6 and Gemini Nano Banana 2.1. AI-generated content.
+</pre></div>
+<div class="meta">Status: draft for Viron. Nothing posted. Brief: <a href="brief.md">brief.md</a>. Essay: <a href="essay.md">essay.md</a>.</div>
+</div></body></html>
