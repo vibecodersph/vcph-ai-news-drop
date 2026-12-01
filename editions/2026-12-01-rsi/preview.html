@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI na ang nagpapabilis sa AI - VCPH draft</title>
+<style>
+:root{--ink:#111014;--bone:#f1ece2;--mag:#e6007e;--grey:#6f6a73}
+*{box-sizing:border-box} body{margin:0;background:#0b0a0d;color:var(--bone);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:40px 24px 80px}
+.kicker{font-family:Consolas,monospace;font-size:12px;letter-spacing:.18em;color:var(--mag);text-transform:uppercase}
+h1{font-family:Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(38px,6vw,64px);line-height:.95;margin:8px 0 6px;text-transform:uppercase}
+.dek{font-family:Consolas,monospace;font-size:14px;color:#b9b3a9;margin-bottom:24px}
+.poster{margin:20px 0 36px} .poster img{width:100%;display:block;border:1px solid #2a2630}
+figcaption{font-family:Consolas,monospace;font-size:12px;color:var(--grey);padding-top:8px}
+.essay{max-width:720px;font-size:19px} .essay p{margin:0 0 18px}
+.essay p:first-of-type::first-letter{font-size:64px;float:left;line-height:.9;padding:6px 8px 0 0;color:var(--mag)}
+.comment{max-width:720px;margin-top:44px;border-top:1px solid #2a2630;padding-top:22px}
+.comment pre{white-space:pre-wrap;font-family:Consolas,monospace;font-size:13px;color:#c9c3b9;background:#141218;padding:18px;border:1px solid #2a2630}
+.meta{font-family:Consolas,monospace;font-size:12px;color:var(--grey);margin-top:28px}
+a{color:var(--mag)}
+</style></head><body><div class="wrap">
+<div class="kicker">Vibe Coders PH // draft, not posted</div>
+<h1>AI na ang nagpapabilis sa AI</h1>
+<div class="dek">RSI at ang Philippine context. Facebook essay.</div>
+<figure class="poster"><img src="poster.png" alt="Poster for AI na ang nagpapabilis sa AI"><figcaption>GPT Image 2.6 Sunburst, 1536x1920. Wordmark composited in code.</figcaption></figure>
+<div class="essay">
+<p>Sabi ng head ng Google DeepMind, ang dahilan kung bakit mabilis lumakas ang Gemini ay hindi lang chips o data. Ang AI na mismo ang tumutulong gawin ang susunod na AI.</p>
+<p>Ito ang tinatawag na recursive self-improvement, o RSI. Hindi ito bagong sci-fi na ideya. Ang bago ay ginagawa na ito sa production. Sa isang interview sa Financial Times, sinabi ni Koray Kavukcuoglu na ang RSI ang nagpapabilis sa release cycle ng Gemini. Apat na bagong model ang lumabas sa ilang buwan. Argon. Carbon. Hydrogen. Neon.</p>
+<p>Ang Neon, na lumabas noong November, ang tinawag niyang pinaka-encouraging. Hindi raw basta hype. &quot;The early signals are very strong,&quot; sabi niya.</p>
+<p>Ano ba talaga ang RSI? Dati, tao ang nag-aayos ng training code, nagde-debug, at nag-e-evaluate ng model. Ngayon, malaking parte niyan ay ginagawa na ng model mismo. Hindi pa ito autonomous. Sinabi ni Kavukcuoglu na hindi nila bibitawan ang human oversight. Tao pa rin ang may hawak ng dial. Pero ang bilis ng ikot, galing na sa makina.</p>
+<p>Bakit ito importante sa Pilipinas?</p>
+<p>Kasi nagko-compound ang loop. If a lab can use AI to improve AI, the time between model generations shrinks. The lab that owns the loop pulls away not by one model, but by every model after it. Meanwhile, the countries that only consume the output update at the speed of their budget cycle.</p>
+<p>Nasa second group tayo. Most Filipino builders use foreign APIs, foreign clouds, foreign models. The productivity gain is real. But the dependence compounds too. Every workflow we build on top of someone else&#x27;s model can be repriced, deprecated, or rate-limited by someone else&#x27;s roadmap.</p>
+<p>The answer is not to build our own Gemini. Wala tayo sa compute at capital na kailangan para doon, and pretending otherwise is a distraction. The answer is to own the parts of the loop that are close to us.</p>
+<p>First, evaluation. Can we test a model in Filipino, on Philippine cases, with Philippine data? If we can&#x27;t, we can&#x27;t tell whether a system is good, safe, or cheap. Evaluation is the first capability, not the last.</p>
+<p>Second, data. Filipino-language corpora, local knowledge, industry workflows. Not scraped garbage. Clean, licensed, domain-specific data that makes a general model useful for a Philippine job.</p>
+<p>Third, vertical products. A model that is 5 percent better at everything is not a business. A system that is 50 percent better at a BPO workflow, a school process, or an MSME task is.</p>
+<p>Fourth, compute access. Not a national supercomputer. A shared facility where startups, universities, and government teams can fine-tune and red-team open models without burning a year of budget on procurement.</p>
+<p>For Filipino builders, the moat is shifting. It is not &quot;marunong akong mag-prompt.&quot; It is &quot;kaya kong i-evaluate, i-adapt, at i-deploy ang model sa isang local na workflow, at kaya kong patunayan ang resulta.&quot;</p>
+<p>The uncomfortable part. If RSI is real, the gap between the labs and everyone else is not a gap in intelligence. It is a gap in iteration speed. And iteration speed is a systems problem. Talent, compute, data, procurement, and patience.</p>
+<p>We cannot out-Google Google. But we can make sure that when the next Gemini lands, we are not just the ones receiving the update. We are the ones who can test it, localize it, and build something on top of it that Google will never build.</p>
+<p>Kung ang AI ay nag-i-improve sa sarili niya, ang tanong para sa atin ay simple. May sarili ba tayong improvement loop?</p>
+</div>
+<div class="comment"><div class="kicker">First comment</div><pre>Sources for the RSI post.
+
+1. Financial Times, &quot;Google DeepMind chief says recent leap in AI capabilities is from self-improvement&quot; (interview with Koray Kavukcuoglu)
+https://app.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1
+
+2. Digital Today, &quot;Tech Insight: Gemini&#x27;s recent performance leap driven by AI self-improvement&quot; (Nov 29, 2026)
+https://www.digitaltoday.co.kr/en/view/132141/tech-insight-gemininis-recent-performance-leap-driven-by-ai-self-improvement
+
+3. Yonhap, interview report (Nov 30, 2026, Korean)
+https://www.yna.co.kr/view/AKR20261130023600009
+
+4. Google Antigravity blog, Gemini 4 Neon
+https://antigravity.google/blog/gemini-4-neon-in-google-antigravity
+
+Notes. RSI does not mean autonomous takeover. Kavukcuoglu said Google would not completely relinquish human oversight.
+
+Sa tingin niyo, ano ang pinakamalapit na pwedeng i-own ng Pinoy sa AI loop? Sagot sa comments.
+
+Written with DeepSeek V4.1 Flash. Poster generated with GPT Image 2.6. AI-generated content.
+</pre></div>
+<div class="meta">Status: draft for Viron. Nothing posted. Essay: <a href="essay.md">essay.md</a>. Prompt: <a href="prompt.md">prompt.md</a>. Sources: <a href="first-comment.md">first-comment.md</a>.</div>
+</div></body></html>
