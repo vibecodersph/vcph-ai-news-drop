@@ -100,7 +100,7 @@ The daily engine is [`engine/ai_news_discord.py`](engine/ai_news_discord.py). It
 - The engine is portable: `VCPH_HOME` can point at another runtime folder, and no executable engine file reads `~/.hermes`.
 - Source registry: [`engine/vcph_source_registry.json`](engine/vcph_source_registry.json) v2.4 (2026-12-16), 59 sources.
 - Feed audit: `.\.venv\Scripts\python.exe engine\vcph_feed_audit.py --max-age-hours 168`.
-- Tests: compile plus `engine\tests\test_caption_shape.py`. A safe, no-spend run is `VCPH_SOURCE_AUDIT_ONLY=1` around the engine.
+- Tests: compile, `engine\tests\test_caption_shape.py`, and `engine\tests\test_history_dedupe.py`. A safe, no-spend run is `VCPH_SOURCE_AUDIT_ONLY=1` around the engine.
 - Before changing code or automation, load the `ponytail` skill. The smallest change that fully works is the house rule.
 
 The engine README and the model pins have the exact commands, environment keys and rollback values.
@@ -171,7 +171,7 @@ Pillow lives in the project `.venv`. Pass native Windows paths to scripts, never
 - Facebook treats a GIF post as a photo, not a video, in some surfaces. Watch the reach before betting a slot on it.
 - `deepseek-v4-pro` silently ignores image input. Vision QA stays on `deepseek-flash`.
 - The source fetcher needs gzip handling and a retry. Some publishers also reject the default user agent; those exceptions live in the registry.
-- History dedupe is title-based. A cross-publisher rewrite can still slip through; the repeat check is a known open quality item.
+- History dedupe uses title similarity plus a distinctive-terms guard. `tests/test_history_dedupe.py` covers the Samsung/Home Credit true repeat and the Codex, Google and ModelScope lookalike pairs that must not be skipped.
 
 ## Approved and current
 

@@ -108,6 +108,7 @@ This calls Lyria 4 through the Gemini Interactions API and writes a 45-second in
 ```powershell
 .\.venv\Scripts\python.exe -m py_compile engine\ai_news_discord.py engine\vcph_export_public.py engine\vcph_audio_theme.py
 .\.venv\Scripts\python.exe engine\tests\test_caption_shape.py
+.\.venv\Scripts\python.exe engine\tests\test_history_dedupe.py
 ```
 
 ## Files

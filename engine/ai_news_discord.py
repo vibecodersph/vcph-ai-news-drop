@@ -1195,9 +1195,38 @@ _DUP_GENERIC = {
 }
 
 
+# Function words and ordinary report verbs are not evidence that two stories
+# are the same event. They caused false repeats in the 2026-12-16 live check
+# ("Google takes on..." vs "Google takes aim at...", two different Codex pieces).
+_DUP_STOPWORDS = {
+    "with", "from", "into", "over", "after", "about", "their", "there",
+    "where", "which", "while", "when", "what", "that", "this", "these",
+    "those", "they", "have", "will", "would", "could", "should", "more",
+    "most", "than", "also", "just", "only", "even", "still", "such", "both",
+    "each", "other", "some", "many", "much", "very", "well", "make", "makes",
+    "made", "takes", "take", "taken", "build", "builds", "built", "using",
+    "used", "uses", "use", "gets", "goes", "going", "went", "comes", "came",
+    "here", "then", "today", "week", "year", "years", "day", "days", "month",
+    "months", "first", "last", "next", "open",
+}
+
+
 def _dup_tokens(text):
     t = re.sub(r"[^a-z0-9 ]+", " ", (text or "").lower())
-    return {w for w in t.split() if len(w) >= 4 and w not in _DUP_GENERIC}
+    return {
+        w for w in t.split()
+        if len(w) >= 4 and w not in _DUP_GENERIC and w not in _DUP_STOPWORDS
+    }
+
+
+def _shared_dup_tokens(a, b):
+    ta, tb = _dup_tokens(a), _dup_tokens(b)
+    shared = ta & tb
+    for x in list(ta):
+        for y in list(tb):
+            if x != y and len(x) >= 5 and len(y) >= 5 and (x.startswith(y) or y.startswith(x)):
+                shared.add(x)
+    return shared
 
 
 def titles_are_duplicate(a, b):
@@ -1207,15 +1236,8 @@ def titles_are_duplicate(a, b):
     slightly different wording ("Apple to provide DepEd..." vs "Apple, DepEd
     partners..."), which the URL/title-prefix dedupe misses.
     """
-    ta, tb = _dup_tokens(a), _dup_tokens(b)
-    if ta and tb:
-        shared = ta & tb
-        for x in list(ta):
-            for y in list(tb):
-                if x != y and len(x) >= 5 and len(y) >= 5 and (x.startswith(y) or y.startswith(x)):
-                    shared.add(x)
-        if len(shared) >= 2:
-            return True
+    if len(_shared_dup_tokens(a, b)) >= 2:
+        return True
     return SequenceMatcher(
         None, _normalize_title(a), _normalize_title(b)
     ).ratio() >= DUPLICATE_TITLE_SIMILARITY
@@ -1366,6 +1388,14 @@ def _duplicate_reason(story, posted_rows):
         containment = title_norm in old or old in title_norm
         if similarity >= DUPLICATE_TITLE_SIMILARITY or (containment and min(len(title_norm), len(old)) >= 28):
             return f"similar title already posted ({similarity:.2f}): {row['title'][:70]}"
+        # Cross-publisher rewrites can drop below the similarity threshold while
+        # still sharing a distinctive cluster of named terms. Requiring both a
+        # low similarity floor and three shared terms keeps "GPT-6.3 in Copilot"
+        # and "Kimi in Copilot" apart while catching a reworded Samsung/Home
+        # Credit story. See tests/test_history_dedupe.py.
+        shared = _shared_dup_tokens(story.get("title", ""), row.get("title", ""))
+        if len(shared) >= 3 and similarity >= 0.40:
+            return f"shared story terms already posted ({', '.join(sorted(shared))}): {row['title'][:70]}"
     return None
 
 

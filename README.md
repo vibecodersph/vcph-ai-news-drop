@@ -68,6 +68,7 @@ GPT Image 2.6 Sunburst was already live before this update. Nano Banana 3 is now
 - Removed the stale NVIDIA Developer AI tag feed; the active NVIDIA Blog remains.
 - Added per-feed user agents where a publisher blocks the default one.
 - The fetcher now handles gzip XML and retries a failed fetch once.
+- History dedupe adds a distinctive-terms guard on top of title similarity, with tests in `engine/tests/test_history_dedupe.py`.
 - The 2026-12-16 audit: **51 OK, 0 DEAD, 4 STALE, 4 skipped non-RSS**.
 
 Full results: [`docs/feed-audit-2026-12-16.md`](docs/feed-audit-2026-12-16.md). The before state is preserved at [`docs/feed-audit-2026-12-16-before.md`](docs/feed-audit-2026-12-16-before.md).
@@ -102,7 +103,7 @@ Remove-Item Env:VCPH_SOURCE_AUDIT_ONLY
 - **Poster model A/B.** Test Nano Banana 3 against GPT Image 2.6 Sunburst on two or three real issues before changing the primary.
 - **The cast.** Four original characters exist. The coder girl is the proposed protagonist. They need names.
 - **GIF cadence.** The sprite strip is the game lane. The still poster stays for stories that need one specific object or a number.
-- **Repeat detection.** The 21-day history filter still allowed a second Samsung/Home Credit story from another publisher. A naive token-overlap fix throws false positives, so the next step is an entity-aware duplicate pass with tests.
+- **PH selection.** The source audit still admits local gadget and financing stories (Infinix HOT 70 Pro, Samsung/Home Credit, Apple Pay) even though the brief says AI and builder news only. Cross-publisher history dedupe is now covered by tests; the next decision is how strict the PH slot should be.
 - **Legacy homes.** The old `vcphos` engine checkout and the private `vibecodersph/vcph-daily-drop` mirror remain as history. The live run is here.
 
 ## History

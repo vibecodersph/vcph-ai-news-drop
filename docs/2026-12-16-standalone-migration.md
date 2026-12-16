@@ -71,23 +71,25 @@ One live Nano Banana 3 call produced a correct 1536x1920 test poster with clean 
 
 ## Open items and next improvements
 
-1. **Cross-publisher repeats.** The second source audit still allowed a Newsbytes rewrite of the Samsung/Home Credit story that was already in issue #216. The 21-day history filter compares normalized title similarity, not the token-overlap check used inside a single run. The token-overlap check is too aggressive to reuse as-is: on the 90 posted titles it produced 27 extra candidate pairs, most of them about different GPT, OpenAI or image-model stories. The next step is an entity-aware duplicate pass, with tests for both true repeats and those lookalikes.
+1. **Cross-publisher repeats: fixed.** The first source audit allowed a Newsbytes rewrite of the Samsung/Home Credit story that was already in issue #216. The history filter now also checks a distinctive-terms guard (three shared terms plus a similarity floor) after the title checks. A stopword layer excludes ordinary verbs and prepositions. The result skips the Samsung, Acer Predator, Asiatel and Visa repeats while no longer skipping the unrelated Google, Codex and ModelScope pairs found in the first live test. Seven tests cover both true repeats and lookalikes.
 2. **Tech Pilipinas intermittently returns malformed XML.** The audit still saw 100 items, while the source audit logged a parse warning twice. Add a retry-on-parse or a different feed URL only after checking the response directly.
 3. **Audio lane.** Get Viron's ears on the 40.9-second Lyria 4 draft before keeping it. If the direction is right, build the 45-second vertical cut and keep one theme across issues.
 4. **Poster A/B.** Run two or three real issues through Nano Banana 3, including its layered SVG output, and compare against GPT Image 2.6 Sunburst at 320 px and full size. Only then consider a primary switch.
 5. **Retire the old homes.** After the Reel runners, V2 scripts and growth scoreboard are updated, remove the `.hermes` compatibility links and archive `vcphos` and the private `vcph-daily-drop` mirror. Until then, the links stay.
 6. **Two env files while other tools migrate.** The Daily Drop uses `var/.env`; other projects still use `~/.hermes/.env`. Rotate a key in both until those projects are moved. `engine/KEY_ROTATION.md` records this.
 7. **A designed public archive.** The current public access is GitHub, raw JSON and RSS. If it needs to be a page a person can browse, add a small static site after the data shape is settled. Do not add a generic design.
+8. **PH slot versus the AI-and-builder rule.** The source audits still admit local gadget and financing stories (Infinix HOT 70 Pro, Samsung/Home Credit, Apple Pay) because the PH filter accepts concrete tech as well as AI. That conflicts with the brief's "AI and builder news only" rule. This is an editorial decision for Viron, not a coding fix.
 
 ## Verification done
 
 - The engine compiles under the project `.venv`.
-- `engine/tests/test_caption_shape.py` passes.
-- A source-audit run in the project exits 0 and selects five stories.
+- `engine/tests/test_caption_shape.py` and `engine/tests/test_history_dedupe.py` pass.
+- A source-audit run in the project exits 0 and selects five stories. After the dedupe guard, it skips the Samsung/Home Credit rewrite and the other recent repeats.
+- A full `VCPH_DELIVERY_DRY_RUN=1` run of the engine passed visual and content gates and delivered nothing.
 - The feed audit exits 0 with 59 sources and zero DEAD.
 - The public export wrote 92 issues and valid RSS/JSON locally.
 - The moved database passes `PRAGMA integrity_check`.
-- The new tasks and the public endpoint are checked in the final verification pass.
+- The four task actions point at the new project and the public endpoint responds; see the final verification pass.
 
 ## Sources
 
