@@ -1,0 +1,648 @@
+{
+  "version": "2.4",
+  "bucket_labels": {
+    "first_party": "First-party labs / model makers",
+    "builder": "Builder / operator feeds",
+    "ph_moat": "PH moat sources",
+    "global_media": "Global / local media"
+  },
+  "sources": [
+    {
+      "name": "TechCrunch AI",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://techcrunch.com/tag/ai/feed/",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36"
+    },
+    {
+      "name": "The Verge AI",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Ars Technica",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "MIT Tech Review",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://www.technologyreview.com/feed/",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "The Decoder",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://the-decoder.com/feed/",
+      "priority_bonus": 0,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "IEEE Spectrum AI",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://spectrum.ieee.org/rss/artificial-intelligence/fulltext",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Simon Willison",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "priority_bonus": 8,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "LangChain Blog",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://blog.langchain.com/rss.xml",
+      "priority_bonus": 8,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Supabase Blog",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://supabase.com/feed.xml",
+      "priority_bonus": 8,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "OpenAI News",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "GitHub Changelog",
+      "bucket": "builder",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://github.blog/changelog/feed/",
+      "priority_bonus": 8,
+      "official_source": true,
+      "tech_signal_bypass": false,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "NVIDIA Blog",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "priority_bonus": 8,
+      "official_source": true,
+      "tech_signal_bypass": false,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Together AI Blog",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://www.together.ai/blog/rss.xml",
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Anthropic News",
+      "bucket": "first_party",
+      "input_group": "first_party_sitemap",
+      "kind": "sitemap",
+      "url": "https://www.anthropic.com/sitemap.xml",
+      "include_prefixes": [
+        "/news/",
+        "/research/",
+        "/engineering/"
+      ],
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Mistral AI News",
+      "bucket": "first_party",
+      "input_group": "first_party_sitemap",
+      "kind": "sitemap",
+      "url": "https://mistral.ai/sitemap.xml",
+      "include_prefixes": [
+        "/news/"
+      ],
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Qwen Research",
+      "bucket": "first_party",
+      "input_group": "first_party_api",
+      "kind": "json_api",
+      "url": "https://qwen.ai/api/page_config?code=research.research-list",
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Qwen HF Models",
+      "bucket": "first_party",
+      "input_group": "first_party_hf_org",
+      "kind": "hf_model_org",
+      "author": "Qwen",
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Rappler Tech",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.rappler.com/technology/feed/",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Rappler Business",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.rappler.com/business/feed/",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Philstar Business",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.philstar.com/rss/business",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "GMA SciTech",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://data.gmanetwork.com/gno/rss/scitech/feed.xml",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "GMA Tech",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://data.gmanetwork.com/gno/rss/scitech/technology/feed.xml",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "BusinessWorld",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.bworldonline.com/feed/",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Newsbytes.ph",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://newsbytes.ph/feed/",
+      "priority_bonus": 10,
+      "user_agent": "curl/8.0",
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Back End News",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://backendnews.net/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "YugaTech",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.yugatech.com/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "BitPinas",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://bitpinas.com/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Fintech News Philippines",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://fintechnews.ph/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow",
+      "user_agent": "Mozilla/5.0"
+    },
+    {
+      "name": "PhilSA",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://philsa.gov.ph/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Inquirer Technology",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://technology.inquirer.net/feed",
+      "priority_bonus": 10,
+      "user_agent": "curl/8.0",
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Hacker News",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://news.ycombinator.com/rss",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Techmeme",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://www.techmeme.com/feed.xml",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Import AI (Substack)",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://importai.substack.com/feed",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "arXiv cs.CL",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "tier": "A",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Unbox.ph",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://unbox.ph/feed/",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Google News: AI Philippines",
+      "bucket": "global_media",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=AI+Philippines+when:7d&hl=en-PH&gl=PH&ceid=PH:en",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 6
+    },
+    {
+      "name": "Google News: Pinoy AI devs",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=AI+Pinoy+developers&hl=en-PH&gl=PH&ceid=PH:en",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 6
+    },
+    {
+      "name": "Product Hunt",
+      "bucket": "builder",
+      "input_group": "tool_job",
+      "kind": "rss",
+      "url": "https://www.producthunt.com/feed",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Google News: AI tool launches",
+      "bucket": "builder",
+      "input_group": "tool_job",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=new+AI+tool+launch&hl=en-US&gl=US&ceid=US:en",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Google News: dev tools",
+      "bucket": "builder",
+      "input_group": "tool_job",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=developer+tool+released+open+source+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Google News: AI jobs PH",
+      "bucket": "ph_moat",
+      "input_group": "tool_job",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=AI+jobs+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "tier": "B",
+      "verify": "allow",
+      "priority_bonus": 0
+    },
+    {
+      "name": "Wired AI",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "priority_bonus": 0,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "arXiv cs.LG",
+      "bucket": "global_media",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "priority_bonus": 0,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Gadget Pilipinas",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.gadgetpilipinas.net/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "NoypiGeeks",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://www.noypigeeks.com/feed/",
+      "priority_bonus": 10,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Tech Pilipinas",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://techpilipinas.com/feed/",
+      "priority_bonus": 10,
+      "tier": "C",
+      "verify": "allow"
+    },
+    {
+      "name": "Google News: AI Pilipinas",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=AI+Pilipinas+when:14d&hl=en-PH&gl=PH&ceid=PH:en",
+      "priority_bonus": 6,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Google News: Maya AI PH",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=Maya+AI+Philippines+when:14d&hl=en-PH&gl=PH&ceid=PH:en",
+      "priority_bonus": 6,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Google News: PH tech",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=Philippines+technology+when:7d&hl=en-PH&gl=PH&ceid=PH:en",
+      "priority_bonus": 6,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Google News: AI BPO PH",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=AI+BPO+Philippines+when:7d&hl=en-PH&gl=PH&ceid=PH:en",
+      "priority_bonus": 6,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Google News: PH AI policy",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=Philippines+AI+policy+when:7d&hl=en-PH&gl=PH&ceid=PH:en",
+      "priority_bonus": 6,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Google News: PH AI jobs",
+      "bucket": "ph_moat",
+      "input_group": "ph",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=Philippines+AI+jobs+when:14d&hl=en-PH&gl=PH&ceid=PH:en",
+      "priority_bonus": 6,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Google DeepMind",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "priority_bonus": 18,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Google AI Blog",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "priority_bonus": 14,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow"
+    },
+    {
+      "name": "Meta Newsroom",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://about.fb.com/news/feed/",
+      "priority_bonus": 10,
+      "official_source": true,
+      "tech_signal_bypass": false,
+      "tier": "B",
+      "verify": "allow"
+    },
+    {
+      "name": "Microsoft Source AI",
+      "bucket": "first_party",
+      "input_group": "first_party_feed",
+      "kind": "rss",
+      "url": "https://news.microsoft.com/source/topics/ai/feed/",
+      "priority_bonus": 12,
+      "official_source": true,
+      "tech_signal_bypass": true,
+      "tier": "A",
+      "verify": "allow",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36"
+    },
+    {
+      "name": "Cursor Changelog",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://cursor.com/changelog/rss.xml",
+      "priority_bonus": 8,
+      "official_source": true,
+      "tech_signal_bypass": false,
+      "tier": "B",
+      "verify": "allow",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36"
+    },
+    {
+      "name": "ElevenLabs Blog",
+      "bucket": "builder",
+      "input_group": "intl",
+      "kind": "rss",
+      "url": "https://elevenlabs.io/blog/rss.xml",
+      "priority_bonus": 8,
+      "official_source": true,
+      "tech_signal_bypass": false,
+      "tier": "B",
+      "verify": "allow"
+    }
+  ],
+  "deny_list": [],
+  "schema_note": "tier: A=major newsroom/lab, B=trade/community, C=unverified community. verify: allow/deny/watch. Added 2026-08-17: HN, Techmeme, Import AI, arXiv x2, Unbox, Google News x3. 2.3 (2026-11-03): pruned 12 feeds that were dead, stale or duplicates (BusinessMirror 403, VentureBeat 429, arXiv cs.AI empty, DeepMind RSS broken, Qwen Blog moved, Cloudflare/GitHub-AM/Replicate stale, HF+Inquirer duplicates); added Wired AI, arXiv cs.LG and PH discovery: Gadget Pilipinas, NoypiGeeks, Tech Pilipinas, Google News AI Pilipinas/GCash-Maya/PH tech/AI BPO/AI education.",
+  "last_updated": "2026-12-16"
+}

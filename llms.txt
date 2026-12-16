@@ -1,0 +1,28 @@
+# VCPH AI News Drop
+
+> The Vibe Coders PH AI News Drop: a daily AI and builder news card for Filipino developers, with the live engine, editorial rules and a machine-readable archive.
+
+## Read first
+
+- [AGENTS.md](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/AGENTS.md): operating brief, editorial rules, engine commands and gates.
+- [README.md](https://github.com/vibecodersph/vcph-ai-news-drop): project overview and public access.
+- [engine/README.md](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/engine/README.md): live engine, setup, model pins and tests.
+- [Model pins](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/docs/model-pins.md): current model evidence and rollback.
+- [Standalone migration record](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/docs/2026-12-16-standalone-migration.md): what changed and what to improve next.
+
+## Live data
+
+- [RSS feed](https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml)
+- [JSON archive](https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/index.json)
+- [Latest issue](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/latest.md)
+- [Latest issue JSON](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/latest.json)
+- [All issues](https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/index.md)
+
+## Project facts
+
+- Daily drop: first published issue #124 (September 2026); the public archive starts there.
+- Schedule: Windows task `VCPH Daily Drop`, 09:00 Philippine time, every day. It posts to Facebook, Discord and Telegram.
+- Current pins: DeepSeek V4.1 Flash 1017 for voice and vision QA; GPT Image 2.6 Sunburst for the poster; Gemini Nano Banana 3 as the fallback painter; Lyria 4 for an optional audio theme.
+- Source registry: v2.4, 59 feeds, audited 2026-12-16 with zero DEAD sources.
+- Public archive: 92 delivered issues as of 2026-12-16. Held issues are excluded.
+- Secrets and runtime state: local `var/` only, never committed.

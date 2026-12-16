@@ -1,5 +1,7 @@
 # GIF v2, GPT Image 2.6, and the DeepSeek pin
 
+> **2026-12-16 update.** The engine and state moved out of `vcphos` and `~/.hermes` into this repository, and the public archive was added. Paths and task details in the Historical sections below may refer to the old Hermes-era setup. The current setup is in [`README.md`](../README.md) and [`engine/README.md`](../engine/README.md); the move is recorded in [`2026-12-16-standalone-migration.md`](2026-12-16-standalone-migration.md).
+
 Research and brainstorm, 2026-11-26. Everything below was measured on this PC that day, or is cited from the linked source. Where a number is a third-party guideline rather than an official limit, it says so.
 
 > **Same-day update.** Four directions were tried on 2026-11-26. The AI-animated poster drifted. The code-drawn arcade screen had no character. The first mascot strip was a 3D toy, not a game. The format that stands is an original pixel-art cast with a reference-conditioned sprite strip. See [`format-sprite-strip.md`](format-sprite-strip.md). The measurements below still explain the limits of the native GIF.

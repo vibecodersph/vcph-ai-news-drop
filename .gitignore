@@ -2,10 +2,15 @@
 .tmp/
 *.pyc
 __pycache__/
+.unlazy/
 
 # Secrets never live here
 .env
 *.env
+
+# Local runtime, state and virtualenv
+.venv/
+/var/
 
 # Big source media stays out until it is a published asset
 *.b64

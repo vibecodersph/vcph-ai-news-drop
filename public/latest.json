@@ -1,0 +1,66 @@
+{
+  "issue": 216,
+  "id": "668429716015c52f",
+  "date": "2026-12-16",
+  "posted_at": "2026-12-16T01:03:58.898812+00:00",
+  "hero": {
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "source": "GitHub Changelog",
+    "cover_line": "Copilot just got a wild new brain",
+    "blurb": "Moonshot's open-weight model for multi-step coding is now generally available inside Copilot, so your AI pair programmer has a new brain."
+  },
+  "stories": [
+    {
+      "n": 1,
+      "headline": "Kimi K3.1 Pro just moved into your GitHub Copilot",
+      "blurb": "Moonshot's open-weight model for multi-step coding is now generally available inside Copilot, so your AI pair programmer has a new brain.",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "published_at": "2026-12-15 21:31:11+00:00"
+    },
+    {
+      "n": 2,
+      "headline": "Samsung PH drops the credit card requirement for Galaxy installments",
+      "blurb": "Home Credit now backs Samsung PH device financing, so eligible buyers can get a Galaxy on 24-month installments with no credit card.",
+      "title": "Samsung expands Galaxy financing in PH with Home Credit",
+      "source": "Back End News",
+      "link": "https://backendnews.net/samsung-expands-galaxy-financing-in-ph-with-home-credit/",
+      "published_at": "2026-12-14 23:42:01+00:00"
+    },
+    {
+      "n": 3,
+      "headline": "Is the MacBook Neo actually good for freelancers?",
+      "blurb": "A longtime Apple user weighs whether the polarizing MacBook Neo is an upgrade or a downgrade for freelance work, price included.",
+      "title": "Is the MacBook Neo good for freelancers?",
+      "source": "Inquirer Technology",
+      "link": "https://technology.inquirer.net/151081/is-the-macbook-neo-good-for-freelancers",
+      "published_at": "2026-12-15 08:59:20+00:00"
+    },
+    {
+      "n": 4,
+      "headline": "Skydive lets ChatGPT see and operate your Mac",
+      "blurb": "OpenAI's new Skydive mode lets ChatGPT watch your Mac in real time and follow typed or voice instructions while you guide it.",
+      "title": "Meet Skydive",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/meet-skydive",
+      "published_at": "2026-12-14 18:00:00+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Joe Belfiore's Galileo puts four rival chatbots in one inbox",
+      "blurb": "The ex-Microsoft exec and his son launched a beta app that imports and organizes conversations from ChatGPT, Claude, Gemini and Copilot.",
+      "title": "Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot (Emma Roth/The Verge)",
+      "source": "Techmeme",
+      "link": "https://www.techmeme.com/261215/p42#a261215p42",
+      "published_at": "2026-12-15 21:40:00+00:00"
+    }
+  ],
+  "caption": "An open-weight model just landed in GitHub Copilot, and your agent can use it. For Pinoy devs, this is a quiet win. Copilot sits in your editor, and now one of its models is open-weight. The multi-step coding muscle is not locked to one vendor. Test it in a tool you already use, then maybe run the weights yourself later. That is real power. Also in the drop: Samsung goes 24-month Home Credit; MacBook Neo for freelancers; ChatGPT drives your Mac; Galileo tidies all your AI chats. Sagot sa comments: open-weight o Copilot pa rin? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH #FilipinoTech",
+  "sources_intro": "Sources for today's drop:",
+  "image": {
+    "file": "images/issue-216.jpg",
+    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-216.jpg"
+  },
+  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-216.md"
+}

@@ -1,12 +1,37 @@
 # AGENTS.md
 
-Operating brief for any agent working in `C:\Users\viron\projects\vcph-ai-news-drop`.
+Operating brief for any agent working on the Vibe Coders PH AI News Drop. It is the canonical entrypoint for this repository. Cursor, Codex and most AGENTS.md readers load it automatically. Claude Code loads `CLAUDE.md`, which imports this file.
 
-Read this, then `README.md`, then `docs/2026-11-26-gif-and-model-research.md` before making anything. Load the `deadpan-poster` skill for still cards and `viron-creative-direction` when a choice is about taste. `C:\Users\viron\projects\vcph-drop-v2\AGENTS.md` holds the house rules in their original wording.
+Read this, then [`README.md`](README.md), [`engine/README.md`](engine/README.md), [`docs/model-pins.md`](docs/model-pins.md), and the latest published issue at [`public/latest.md`](public/latest.md).
+
+The local production home on Viron's PC is `C:\Users\viron\projects\vcph-ai-news-drop`. The public repository is <https://github.com/vibecodersph/vcph-ai-news-drop>. The public feed is <https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml>.
 
 ## Mission
 
 Keep the Vibe Coders PH AI News Drop worth stopping for. One absurd but literally true premise, told the way a Filipino builder would tell it, with an opinion and not a press release.
+
+## Canonical homes
+
+| Thing | Where |
+|---|---|
+| Engine | [`engine/`](engine) |
+| Runtime secrets and state | `var/` on Viron's PC, gitignored |
+| Editorial editions | [`editions/`](editions) |
+| Inbound links and takes | [`inbound/`](inbound) |
+| Research and audits | [`docs/`](docs) |
+| Public archive | [`public/`](public) |
+| Still and GIF tooling | [`scripts/`](scripts) |
+| Wordmark and templates | [`assets/`](assets) |
+
+The engine does not read `~/.hermes` any more. Three compatibility links remain for other projects that still read the Daily Drop's reports: `.hermes/state/vcph_issues` points to `var/state/vcph_issues`, and the old database and issue counter paths are hard links to `var/state/`. Do not rebuild the engine around those links. They are for the Reel runners, the V2 scripts and the growth scoreboard only.
+
+## What posts, and who approves
+
+The scheduled 09:00 Daily Drop runs on Viron's standing approval and posts automatically to Facebook, Discord and Telegram. That standing approval covers the existing daily lane only.
+
+Nothing else posts without Viron's yes on the exact caption and first comment. This includes manual runs, new formats, new lanes, a changed voice, or a change to what the daily engine sends.
+
+The public archive is generated from already delivered issues. It is not a new approval step and it never publishes held issues.
 
 ## Hard rules (a failure, not a preference)
 
@@ -19,26 +44,28 @@ Keep the Vibe Coders PH AI News Drop worth stopping for. One absurd but literall
 7. **Two independent sources** for every fact on the card and in the caption. Check the Page's last 7 days so a story is not repeated.
 8. **The premise is the news.** If the poster needs the caption to explain it, the poster is wrong.
 9. **No real person, no brand logo, no app icon** in generated art. Every figure is invented and fictional.
-10. **Nothing posts without Viron's yes** on the exact caption and first comment.
+10. **Nothing new posts without Viron's yes** on the exact caption and first comment. The scheduled 09:00 Daily Drop runs daily on the standing approval from 2026-10-09.
 
 ## Voice
 
-A normal citizen who is also a columnist. Hook, story, punchline. The opinion is in front and the numbers are in the sources comment, one or two in the whole piece at most. Reads as Filipino, not as translated English: build the line on a construction people already know and say it out loud before it goes on a card.
+A normal citizen who is also a columnist. Hook, story, punchline. The opinion is in front and the numbers are in the sources comment, one or two in the whole piece at most. Reads as Filipino, not as translated English: build the line on a construction people already know and say it out loud before it goes on a card. The vendored guide is [`engine/voice/vibecodersph-voice.md`](engine/voice/vibecodersph-voice.md).
+
+On Viron's PC, load `viron-creative-direction` for taste questions and `deadpan-poster` for still cards. On any other machine, this file and the docs are the source of truth.
 
 ## Lane A. Daily still poster
 
-The proven path, still the default.
+The proven path, and the default.
 
 1. Pick the story. Two sources, not already on the Page in the last 7 days, AI or builder news.
 2. Write the premise in one sentence. If it is a thing a reader can hold, use *tiny head*. If it is a number or verdict, use *object head*. If it is scale or a crowd, use *colossal object*.
 3. Write the prompt with the exact word whitelist, the palette (max four colours), the clean futuristic set, and an empty darker bottom-right corner.
-4. Generate: `gpt-image-2.6-sunburst`, `1536x1920`, `quality high`, `output_format jpeg`.
+4. Generate with `gpt-image-2.6-sunburst`, `1536x1920`, `quality high`, `output_format jpeg`.
 5. Overlay the wordmark, no plate and no full-width gradient. Only a faint glow behind the mark.
 6. Read every word against the whitelist. Check the 320px thumbnail. Then caption and first comment.
 
 ## Lane B. SPRITE STRIP (the GIF)
 
-Native GPT Image 2.6, reference-conditioned, no animation code. Read [`docs/format-sprite-strip.md`](docs/format-sprite-strip.md).
+Native GPT Image 2.6, reference-conditioned, no animation code. Full guide: [`docs/format-sprite-strip.md`](docs/format-sprite-strip.md).
 
 1. The cast is in `editions/2026-11-26-coder-run/cast.png`: tarsier, coder girl, masked fighter, CRT robot. The coder girl is the protagonist.
 2. Crop the character. Do not describe the character from text alone; the strip will lose the face and clothes.
@@ -62,6 +89,22 @@ Viron drops a YouTube link, an article, a post, a screenshot. He wants the Page'
 5. Choose the format. Still poster by default. GIF only if the premise is physical. Carousel or Reel only if the story has steps.
 6. Make it, gate it, then bring Viron the card plus three caption options and the first comment.
 
+## Engine operations
+
+The daily engine is [`engine/ai_news_discord.py`](engine/ai_news_discord.py). It collects the registry, ranks and dedupes, rewrites in the VCPH voice, paints the cover, runs QA, delivers and archives.
+
+- Task `VCPH Daily Drop` runs `engine\vcph_daily.bat` at 09:00 daily.
+- The windows `VCPH Daily Drop Backup` (02:30), `VCPH Daily Drop Watchdog` (10:10) and `VCPH Daily Drop GitSync` (11:00) keep their names and times.
+- `engine\vcph_gitsync.py` exports the public archive and pushes only `public/`. It never stages editorial drafts or code.
+- Secrets and state are under `var/`. Never print, commit or paste `var/.env`.
+- The engine is portable: `VCPH_HOME` can point at another runtime folder, and no executable engine file reads `~/.hermes`.
+- Source registry: [`engine/vcph_source_registry.json`](engine/vcph_source_registry.json) v2.4 (2026-12-16), 59 sources.
+- Feed audit: `.\.venv\Scripts\python.exe engine\vcph_feed_audit.py --max-age-hours 168`.
+- Tests: compile plus `engine\tests\test_caption_shape.py`. A safe, no-spend run is `VCPH_SOURCE_AUDIT_ONLY=1` around the engine.
+- Before changing code or automation, load the `ponytail` skill. The smallest change that fully works is the house rule.
+
+The engine README and the model pins have the exact commands, environment keys and rollback values.
+
 ## Gates before anything is called ready
 
 | Gate | How |
@@ -72,36 +115,49 @@ Viron drops a YouTube link, an article, a post, a screenshot. He wants the Page'
 | File size | GIF under 8 MB. Poster preview under 1 MB when committed. |
 | Repeat | The story is not on the Page in the last 7 days. |
 | Sources | Two independent links, in the first comment. |
+| Engine | Source audit returns five stories, caption tests pass, and the feed audit has no DEAD source. |
+| Public archive | Run the exporter. Never hand-edit `public/`. |
 
 ## Files
 
 ```
-editions/YYYY-MM-DD-slug/
-  prompt.md        the exact prompt and model settings
-  poster.gif       the published asset
-  poster.mp4       the Instagram twin
-  caption.md       caption and first comment, as posted
-  sources.md       the two or more links
+AGENTS.md            this brief
+CLAUDE.md            Claude Code import plus local skill pointers
+README.md            project overview and public access
+llms.txt             agent-readable index
+engine/              production engine, tests, source registry, voice guide
+editions/            one folder per drop: prompt, poster, gif, caption, sources
+inbound/             the links Viron drops, one file each
+docs/                research, model pins, feed audits, legacy documents
+public/              generated public archive, feed and issue pages
+scripts/             GIF and production tools
+assets/              VCPH wordmark and templates
+var/                 runtime secrets, state and logs (gitignored)
 ```
-
-`inbound/` uses `_template.md`. Never delete an edition after it posts. The record is the asset.
 
 ## Models and commands
 
+Full evidence and rollback: [`docs/model-pins.md`](docs/model-pins.md).
+
 | Job | Model |
 |---|---|
-| Voice, angle, caption | `deepseek-flash` (V4.1 Flash, 2026-10-17), reasoning `max` |
-| Vision QA on the card | `deepseek-flash` (the only DeepSeek model that sees images) |
+| Voice, angle, caption | `deepseek-flash` (DeepSeek V4.1 Flash 1017), reasoning `max` |
+| Vision QA on the card | `deepseek-flash`, reasoning `high` |
 | Still poster | `gpt-image-2.6-sunburst`, 1536x1920, high |
-| GIF | `gpt-image-2.6-sunburst`, 768x960, 6 frames |
+| GIF | `gpt-image-2.6-sunburst`, 768x960, six frames |
 | Fast draft image | `gpt-image-2.6-flare` |
+| Gemini fallback painter | `gemini-nano-banana-3` |
+| Optional audio theme | `lyria-4` |
 
-Pillow lives in `C:\Users\viron\projects\carousel-app\.venv\Scripts\python.exe`. A bare `python` has no PIL. Pass native Windows paths to scripts, never `~/...`.
+Pillow lives in the project `.venv`. Pass native Windows paths to scripts, never `~/...`.
 
 ## Do not touch
 
-- The live Windows task `VCPH Daily Drop` and the script it runs during its 09:00 window.
-- `~/.hermes/.env`. Read it, never print it, never commit it.
+- The live Windows task `VCPH Daily Drop` or the script it runs during its 09:00 window.
+- `var/.env`. Read it, never print it, never commit it.
+- The voice guide [`engine/voice/vibecodersph-voice.md`](engine/voice/vibecodersph-voice.md) without Viron's approval.
+- `public/` by hand. Change the exporter and rerun it.
+- The `.hermes` compatibility links until the Reel runners, V2 scripts and growth scoreboard are moved to the new paths.
 - `vcph-drop-v2` while its queue task is armed, unless the task itself is the subject.
 
 ## Known traps
@@ -113,3 +169,14 @@ Pillow lives in `C:\Users\viron\projects\carousel-app\.venv\Scripts\python.exe`.
 - Frame six never exactly equals frame one. Either trim to the cycle or let `gif_loop.py` append frame one.
 - Instagram will not take a GIF in the feed. Post the MP4.
 - Facebook treats a GIF post as a photo, not a video, in some surfaces. Watch the reach before betting a slot on it.
+- `deepseek-v4-pro` silently ignores image input. Vision QA stays on `deepseek-flash`.
+- The source fetcher needs gzip handling and a retry. Some publishers also reject the default user agent; those exceptions live in the registry.
+- History dedupe is title-based. A cross-publisher rewrite can still slip through; the repeat check is a known open quality item.
+
+## Approved and current
+
+- **2026-10-09.** The Daily Drop stays daily at 09:00 and the Facebook card does not count against the Reel runners' gap or daily cap.
+- **2026-11-26.** The editorial work moved out of Hermes into this workspace. Stills use GPT Image 2.6 Sunburst; the sprite strip is the GIF lane. Nine-frame GIFs at poster size are ruled out.
+- **2026-12-16.** The engine and state moved from `vcphos` and `~/.hermes` into this project. The source registry was refreshed to v2.4. GPT Image 2.6 Sunburst and DeepSeek Flash stay the pins. Nano Banana 3 becomes the fallback painter and Lyria 4 powers an optional local audio draft. The project is public at <https://github.com/vibecodersph/vcph-ai-news-drop>.
+
+Older entry points are preserved: the previous editorial README and brief are in `docs/legacy-editorial-readme-2026-11-26.md` and `docs/legacy-agents-2026-11-26.md`. The previous engine README is in `engine/docs/legacy-engine-readme-2026-11-03.md`.
