@@ -1,66 +1,66 @@
 {
-  "issue": 216,
-  "id": "668429716015c52f",
-  "date": "2026-12-16",
-  "posted_at": "2026-12-16T01:03:58.898812+00:00",
+  "issue": 217,
+  "id": "a9337034a4e59ef3",
+  "date": "2026-12-17",
+  "posted_at": "2026-12-17T01:07:03.610314+00:00",
   "hero": {
-    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-    "source": "GitHub Changelog",
-    "cover_line": "Copilot just got a wild new brain",
-    "blurb": "Moonshot's open-weight model for multi-step coding is now generally available inside Copilot, so your AI pair programmer has a new brain."
+    "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+    "source": "Techmeme",
+    "cover_line": "No more waiting your turn",
+    "blurb": "Google's Duplex 1 is its first full duplex model, so no more waiting for the beep, it hears you while it answers."
   },
   "stories": [
     {
       "n": 1,
-      "headline": "Kimi K3.1 Pro just moved into your GitHub Copilot",
-      "blurb": "Moonshot's open-weight model for multi-step coding is now generally available inside Copilot, so your AI pair programmer has a new brain.",
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "source": "GitHub Changelog",
-      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "published_at": "2026-12-15 21:31:11+00:00"
+      "headline": "Gemini can now listen and talk at the same time",
+      "blurb": "Google's Duplex 1 is its first full duplex model, so no more waiting for the beep, it hears you while it answers.",
+      "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+      "source": "Techmeme",
+      "link": "https://www.techmeme.com/261216/p62#a261216p62",
+      "published_at": "2026-12-16 20:35:02+00:00"
     },
     {
       "n": 2,
-      "headline": "Samsung PH drops the credit card requirement for Galaxy installments",
-      "blurb": "Home Credit now backs Samsung PH device financing, so eligible buyers can get a Galaxy on 24-month installments with no credit card.",
-      "title": "Samsung expands Galaxy financing in PH with Home Credit",
-      "source": "Back End News",
-      "link": "https://backendnews.net/samsung-expands-galaxy-financing-in-ph-with-home-credit/",
-      "published_at": "2026-12-14 23:42:01+00:00"
+      "headline": "PH wants $500M to get its workforce AI-ready",
+      "blurb": "It would fund TESDA skills credentials, AI governance and broadband reform, because AI is changing jobs faster than policy can keep up.",
+      "title": "Philippines Seeks $500M World Bank Loan to Fund AI Workforce Training, Government AI Rules",
+      "source": "BitPinas",
+      "link": "https://bitpinas.com/ai/ph-world-bank-loan-ai/",
+      "published_at": "2026-12-16 06:50:00+00:00"
     },
     {
       "n": 3,
-      "headline": "Is the MacBook Neo actually good for freelancers?",
-      "blurb": "A longtime Apple user weighs whether the polarizing MacBook Neo is an upgrade or a downgrade for freelance work, price included.",
-      "title": "Is the MacBook Neo good for freelancers?",
-      "source": "Inquirer Technology",
-      "link": "https://technology.inquirer.net/151081/is-the-macbook-neo-good-for-freelancers",
-      "published_at": "2026-12-15 08:59:20+00:00"
+      "headline": "Infinix HOT 70 Pro lands in PH with color-shifting backs",
+      "blurb": "The HOT 70 Pro 5G lands in the Philippines on December 18 with a 50MP Sony camera and color-shifting finishes.",
+      "title": "Infinix HOT 70 Pro 5G Brings Color-Shifting Finishes and a 50MP Sony Camera to the Philippines",
+      "source": "Gadget Pilipinas",
+      "link": "https://www.gadgetpilipinas.net/2026/12/infinix-hot-70-pro-5g-philippines/",
+      "published_at": "2026-12-16 06:59:07+00:00"
     },
     {
       "n": 4,
-      "headline": "Skydive lets ChatGPT see and operate your Mac",
-      "blurb": "OpenAI's new Skydive mode lets ChatGPT watch your Mac in real time and follow typed or voice instructions while you guide it.",
-      "title": "Meet Skydive",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/meet-skydive",
-      "published_at": "2026-12-14 18:00:00+00:00"
+      "headline": "Anthropic says AI is not killing US jobs. Yet.",
+      "blurb": "Productivity is climbing in AI-exposed industries, but unemployment and wages barely moved. The roles and hiring patterns are what is shifting.",
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "source": "The Decoder",
+      "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+      "published_at": "2026-12-16 17:18:58+00:00"
     },
     {
       "n": 5,
-      "headline": "Joe Belfiore's Galileo puts four rival chatbots in one inbox",
-      "blurb": "The ex-Microsoft exec and his son launched a beta app that imports and organizes conversations from ChatGPT, Claude, Gemini and Copilot.",
-      "title": "Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot (Emma Roth/The Verge)",
-      "source": "Techmeme",
-      "link": "https://www.techmeme.com/261215/p42#a261215p42",
-      "published_at": "2026-12-15 21:40:00+00:00"
+      "headline": "ElevenLabs just dropped a Wrapped for your voice AI products",
+      "blurb": "ElevenAPI Wrapped recaps what your products said, heard and did in 2026, and ranks your workspace against every other voice builder.",
+      "title": "Introducing ElevenAPI Wrapped",
+      "source": "ElevenLabs Blog",
+      "link": "https://elevenlabs.io/blog/elevenapi-wrapped",
+      "published_at": "2026-12-16 17:00:00+00:00"
     }
   ],
-  "caption": "An open-weight model just landed in GitHub Copilot, and your agent can use it. For Pinoy devs, this is a quiet win. Copilot sits in your editor, and now one of its models is open-weight. The multi-step coding muscle is not locked to one vendor. Test it in a tool you already use, then maybe run the weights yourself later. That is real power. Also in the drop: Samsung goes 24-month Home Credit; MacBook Neo for freelancers; ChatGPT drives your Mac; Galileo tidies all your AI chats. Sagot sa comments: open-weight o Copilot pa rin? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH #FilipinoTech",
+  "caption": "Gemini can now talk and listen at once, no more waiting your turn. Voice bots that make you wait your turn suddenly feel old. Filipino builders see it first, since customers cut in, even on bad links. Google's Gemini Live Duplex 1 hears you while it talks, and Gemini Live 1 boosts the everyday assistant. The pause is gone. That is the win. Also in the drop: PH's $500M World Bank AI loan; Infinix HOT 70 Pro 5G on Dec 18; Anthropic: no US job wipeout yet; ElevenLabs Wrapped. Sagot sa comments: ok lang bang mag-cut in ang AI mo? Yes or no. 🌀 The Daily Drop · Dec 17 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH",
   "sources_intro": "Sources for today's drop:",
   "image": {
-    "file": "images/issue-216.jpg",
-    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-216.jpg"
+    "file": "images/issue-217.jpg",
+    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-217.jpg"
   },
-  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-216.md"
+  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-217.md"
 }

@@ -5,8 +5,16 @@
   <link>https://github.com/vibecodersph/vcph-ai-news-drop</link>
   <description>Vibe Coders PH's daily AI and builder news drop, with sources and posters.</description>
   <language>en-PH</language>
-  <lastBuildDate>Wed, 16 Dec 2026 01:03:58 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 01:07:03 GMT</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Issue 217: No more waiting your turn</title>
+    <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-217.md</link>
+    <guid isPermaLink="false">vcph-ai-news-drop-issue-217</guid>
+    <pubDate>Thu, 17 Dec 2026 01:07:03 GMT</pubDate>
+    <description>&lt;p&gt;Google's Duplex 1 is its first full duplex model, so no more waiting for the beep, it hears you while it answers.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.techmeme.com/261216/p62#a261216p62"&gt;Gemini can now listen and talk at the same time&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://bitpinas.com/ai/ph-world-bank-loan-ai/"&gt;PH wants $500M to get its workforce AI-ready&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.gadgetpilipinas.net/2026/12/infinix-hot-70-pro-5g-philippines/"&gt;Infinix HOT 70 Pro lands in PH with color-shifting backs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"&gt;Anthropic says AI is not killing US jobs. Yet.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://elevenlabs.io/blog/elevenapi-wrapped"&gt;ElevenLabs just dropped a Wrapped for your voice AI products&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <media:content url="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-217.jpg" medium="image" type="image/jpeg" />
+  </item>
   <item>
     <title>Issue 216: Copilot just got a wild new brain</title>
     <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-216.md</link>

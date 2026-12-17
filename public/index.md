@@ -4,6 +4,7 @@ Machine-readable: [feed.xml](feed.xml), [index.json](index.json), [latest.json](
 
 | Issue | Date | Hero |
 |---|---|---|
+| [#217](issues/issue-217.md) | 2026-12-17 | No more waiting your turn |
 | [#216](issues/issue-216.md) | 2026-12-16 | Copilot just got a wild new brain |
 | [#215](issues/issue-215.md) | 2026-12-14 | 48 Hours Old And Already Sculpting |
 | [#214](issues/issue-214.md) | 2026-12-13 | It ships while you sleep |
