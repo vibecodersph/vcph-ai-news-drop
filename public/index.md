@@ -4,6 +4,7 @@ Machine-readable: [feed.xml](feed.xml), [index.json](index.json), [latest.json](
 
 | Issue | Date | Hero |
 |---|---|---|
+| [#218](issues/issue-218.md) | 2026-12-18 | Open weights just got chonky |
 | [#217](issues/issue-217.md) | 2026-12-17 | No more waiting your turn |
 | [#216](issues/issue-216.md) | 2026-12-16 | Copilot just got a wild new brain |
 | [#215](issues/issue-215.md) | 2026-12-14 | 48 Hours Old And Already Sculpting |

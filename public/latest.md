@@ -1,20 +1,20 @@
-# Issue 217: No more waiting your turn
+# Issue 218: Open weights just got chonky
 
-Published 2026-12-17. Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)
+Published 2026-12-18. Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed "NemoChonks" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)
 Hero source: Techmeme.
 
-![Issue 217 poster](../images/issue-217.jpg)
+![Issue 218 poster](../images/issue-218.jpg)
 
-Google's Duplex 1 is its first full duplex model, so no more waiting for the beep, it hears you while it answers.
+Mistral and Nvidia built two open-weight models, gave them the codename NemoChonks, and claim Flash beats US open models.
 
 ## Stories
 
-1. **Gemini can now listen and talk at the same time** - Google's Duplex 1 is its first full duplex model, so no more waiting for the beep, it hears you while it answers. (Techmeme) [source](https://www.techmeme.com/261216/p62#a261216p62)
-2. **PH wants $500M to get its workforce AI-ready** - It would fund TESDA skills credentials, AI governance and broadband reform, because AI is changing jobs faster than policy can keep up. (BitPinas) [source](https://bitpinas.com/ai/ph-world-bank-loan-ai/)
-3. **Infinix HOT 70 Pro lands in PH with color-shifting backs** - The HOT 70 Pro 5G lands in the Philippines on December 18 with a 50MP Sony camera and color-shifting finishes. (Gadget Pilipinas) [source](https://www.gadgetpilipinas.net/2026/12/infinix-hot-70-pro-5g-philippines/)
-4. **Anthropic says AI is not killing US jobs. Yet.** - Productivity is climbing in AI-exposed industries, but unemployment and wages barely moved. The roles and hiring patterns are what is shifting. (The Decoder) [source](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)
-5. **ElevenLabs just dropped a Wrapped for your voice AI products** - ElevenAPI Wrapped recaps what your products said, heard and did in 2026, and ranks your workspace against every other voice builder. (ElevenLabs Blog) [source](https://elevenlabs.io/blog/elevenapi-wrapped)
+1. **Mistral's NemoChonks claim to beat US open models** - Mistral and Nvidia built two open-weight models, gave them the codename NemoChonks, and claim Flash beats US open models. (Techmeme) [source](https://www.techmeme.com/261217/p51#a261217p51)
+2. **Apple's Home Collection: smart home gear with LG and Schneider** - Apple's Home Collection brings LG and Schneider into the fold, with smart home accessories co-developed by the two industrial giants. (YugaTech) [source](https://www.yugatech.com/news/apple-reveals-home-collection-smart-home-accessories/#utm_source=rss&utm_medium=rss&utm_campaign=apple-reveals-home-collection-smart-home-accessories)
+3. **ADB's $27 million bet on Laguna AI parts: 500 jobs** - ADB's $27 million goes to Eng Teknologi, a Laguna AI cooling parts maker, with at least 500 jobs coming. (Back End News) [source](https://backendnews.net/adb-invests-27-million-in-ai-data-center-parts-maker-in-laguna/)
+4. **GPT-6.3 Astra goes viral for guessing PINs and reading lips** - Viral clips show GPT-6.3 Astra guessing PINs, reading lips, rebuilding shredded papers, decoding handwriting from pen movement, which is impressive and terrifying. (The Verge AI) [source](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
+5. **OpenAI's report says ChatGPT helped voters find reliable 2026 info** - OpenAI's review looks at how ChatGPT helped voters find reliable 2026 info, plus efforts to curb AI misuse and protect election systems. (OpenAI News) [source](https://openai.com/index/global-post-election-report)
 
 ## Caption
 
-Gemini can now talk and listen at once, no more waiting your turn. Voice bots that make you wait your turn suddenly feel old. Filipino builders see it first, since customers cut in, even on bad links. Google's Gemini Live Duplex 1 hears you while it talks, and Gemini Live 1 boosts the everyday assistant. The pause is gone. That is the win. Also in the drop: PH's $500M World Bank AI loan; Infinix HOT 70 Pro 5G on Dec 18; Anthropic: no US job wipeout yet; ElevenLabs Wrapped. Sagot sa comments: ok lang bang mag-cut in ang AI mo? Yes or no. 🌀 The Daily Drop · Dec 17 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH
+Two new open-weight models are called NemoChonks, and Mistral says Flash beats US open models. For Pinoy builders, open weights mean you can run the model locally and stop paying API rent. If Flash beats US open models, local teams get a stronger free starting point for their next app. Catch: it is a preview, so wait for real benchmarks before you rebuild your stack. Also in the drop: Apple smart home; ADB $27M Laguna AI parts maker; GPT-6.3 Astra spy clips; OpenAI election report. Sagot sa comments: Open weights or API? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH #FilipinoTech

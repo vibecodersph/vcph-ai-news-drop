@@ -5,8 +5,16 @@
   <link>https://github.com/vibecodersph/vcph-ai-news-drop</link>
   <description>Vibe Coders PH's daily AI and builder news drop, with sources and posters.</description>
   <language>en-PH</language>
-  <lastBuildDate>Thu, 17 Dec 2026 01:07:03 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:05:56 GMT</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Issue 218: Open weights just got chonky</title>
+    <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-218.md</link>
+    <guid isPermaLink="false">vcph-ai-news-drop-issue-218</guid>
+    <pubDate>Fri, 18 Dec 2026 01:05:56 GMT</pubDate>
+    <description>&lt;p&gt;Mistral and Nvidia built two open-weight models, gave them the codename NemoChonks, and claim Flash beats US open models.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.techmeme.com/261217/p51#a261217p51"&gt;Mistral's NemoChonks claim to beat US open models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.yugatech.com/news/apple-reveals-home-collection-smart-home-accessories/#utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=apple-reveals-home-collection-smart-home-accessories"&gt;Apple's Home Collection: smart home gear with LG and Schneider&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://backendnews.net/adb-invests-27-million-in-ai-data-center-parts-maker-in-laguna/"&gt;ADB's $27 million bet on Laguna AI parts: 500 jobs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"&gt;GPT-6.3 Astra goes viral for guessing PINs and reading lips&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/global-post-election-report"&gt;OpenAI's report says ChatGPT helped voters find reliable 2026 info&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <media:content url="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-218.jpg" medium="image" type="image/jpeg" />
+  </item>
   <item>
     <title>Issue 217: No more waiting your turn</title>
     <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-217.md</link>
