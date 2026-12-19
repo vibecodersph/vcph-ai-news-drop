@@ -1,66 +1,66 @@
 {
-  "issue": 218,
-  "id": "d15e362a19069c63",
-  "date": "2026-12-18",
-  "posted_at": "2026-12-18T01:05:56.081098+00:00",
+  "issue": 219,
+  "id": "70d4fef65ca37874",
+  "date": "2026-12-19",
+  "posted_at": "2026-12-19T01:02:56.810361+00:00",
   "hero": {
-    "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
-    "source": "Techmeme",
-    "cover_line": "Open weights just got chonky",
-    "blurb": "Mistral and Nvidia built two open-weight models, gave them the codename NemoChonks, and claim Flash beats US open models."
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "source": "OpenAI News",
+    "cover_line": "It watches while it answers",
+    "blurb": "Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks."
   },
   "stories": [
     {
       "n": 1,
-      "headline": "Mistral's NemoChonks claim to beat US open models",
-      "blurb": "Mistral and Nvidia built two open-weight models, gave them the codename NemoChonks, and claim Flash beats US open models.",
-      "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
-      "source": "Techmeme",
-      "link": "https://www.techmeme.com/261217/p51#a261217p51",
-      "published_at": "2026-12-17 19:10:01+00:00"
+      "headline": "ChatGPT just learned to watch and talk at once",
+      "blurb": "Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks.",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18 08:00:00+00:00"
     },
     {
       "n": 2,
-      "headline": "Apple's Home Collection: smart home gear with LG and Schneider",
-      "blurb": "Apple's Home Collection brings LG and Schneider into the fold, with smart home accessories co-developed by the two industrial giants.",
-      "title": "Apple reveals Home Collection smart home accessories",
-      "source": "YugaTech",
-      "link": "https://www.yugatech.com/news/apple-reveals-home-collection-smart-home-accessories/#utm_source=rss&utm_medium=rss&utm_campaign=apple-reveals-home-collection-smart-home-accessories",
-      "published_at": "2026-12-17 07:50:34+00:00"
+      "headline": "Maya puts cashless terminals in 2,400 Alfamart stores",
+      "blurb": "That is 2,400 more places to pay by phone instead of digging for cash. Your convenience store run gets a small upgrade.",
+      "title": "Maya Rolls Out Cashless Payment Terminals at 2,400 Alfamart Stores",
+      "source": "Fintech News Philippines",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlEbHo5RERWbXhqMzU1RGVjVW4tUTdERnBMd1V2cGNVQWZBTDRlV2RjR0NVMlRSa0UxZExqbnRXeXdRV3lETXZlalNsTmNUZ1ZZbEQ4bW0zZ1VGeWpvdGg3NWZSMFR4clFyMGo3MzNHTldjZ1F5N2FWSzhkbG1kMGtMa3hnazFocWZ1MTBDZFhfLWVjbzB1T0R3RWs4X3p1Q2xxYVNxOXZIWjZaRGhTVQ?oc=5",
+      "published_at": "2026-12-18 05:13:21+00:00"
     },
     {
       "n": 3,
-      "headline": "ADB's $27 million bet on Laguna AI parts: 500 jobs",
-      "blurb": "ADB's $27 million goes to Eng Teknologi, a Laguna AI cooling parts maker, with at least 500 jobs coming.",
-      "title": "ADB invests $27 million in AI data center parts maker in Laguna",
-      "source": "Back End News",
-      "link": "https://backendnews.net/adb-invests-27-million-in-ai-data-center-parts-maker-in-laguna/",
-      "published_at": "2026-12-18 00:38:56+00:00"
+      "headline": "Skydive voice control just landed on Windows",
+      "blurb": "The hands-free mode from macOS is now on the Windows desktop app, and more ChatGPT plans can try it for a while.",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-18 23:04:08+00:00"
     },
     {
       "n": 4,
-      "headline": "GPT-6.3 Astra goes viral for guessing PINs and reading lips",
-      "blurb": "Viral clips show GPT-6.3 Astra guessing PINs, reading lips, rebuilding shredded papers, decoding handwriting from pen movement, which is impressive and terrifying.",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "published_at": "2026-12-18 00:37:57+00:00"
+      "headline": "A new plugin taps your Codex session to run models",
+      "blurb": "Simon Willison fixed his plugin to tap your existing Codex or ChatGPT session, billing models to the subscription you already pay for.",
+      "title": "llm-openai-via-codex 0.1a1",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "published_at": "2026-12-18 07:10:13+00:00"
     },
     {
       "n": 5,
-      "headline": "OpenAI's report says ChatGPT helped voters find reliable 2026 info",
-      "blurb": "OpenAI's review looks at how ChatGPT helped voters find reliable 2026 info, plus efforts to curb AI misuse and protect election systems.",
-      "title": "Global post-election report",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/global-post-election-report",
-      "published_at": "2026-12-17 17:00:00+00:00"
+      "headline": "Mistral bets cheap open-weight models can undercut China",
+      "blurb": "Mistral's new open-weight models are not as strong as Chinese rivals, but the French lab says price makes up for it.",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "source": "Wired AI",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "published_at": "2026-12-17 18:42:51+00:00"
     }
   ],
-  "caption": "Two new open-weight models are called NemoChonks, and Mistral says Flash beats US open models. For Pinoy builders, open weights mean you can run the model locally and stop paying API rent. If Flash beats US open models, local teams get a stronger free starting point for their next app. Catch: it is a preview, so wait for real benchmarks before you rebuild your stack. Also in the drop: Apple smart home; ADB $27M Laguna AI parts maker; GPT-6.3 Astra spy clips; OpenAI election report. Sagot sa comments: Open weights or API? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH #FilipinoTech",
+  "caption": "An AI can now see what you show it and answer out loud in real time. For anyone building apps, this changes what a support bot or tutor can be. You no longer type a question and wait; you hold up a broken part or a receipt and get a spoken answer while you are still holding it. That is a real shift for e-commerce chats, field service tools, and online tutoring. Pinoy builders should test this on messy real-world inputs, not demos, before shipping it to customers. Also in the drop: Maya's 2,400 Alfamart cashless terminals; Skydive voice control on Windows; a new Codex session plugin for LLM; Mistral's cheap open-weight bet. Sagot sa comments: Would you video-call an AI? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #OpenAI #TechPH #FilipinoTech",
   "sources_intro": "Sources for today's drop:",
   "image": {
-    "file": "images/issue-218.jpg",
-    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-218.jpg"
+    "file": "images/issue-219.jpg",
+    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-219.jpg"
   },
-  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-218.md"
+  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-219.md"
 }

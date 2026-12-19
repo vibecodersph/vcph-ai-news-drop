@@ -5,8 +5,16 @@
   <link>https://github.com/vibecodersph/vcph-ai-news-drop</link>
   <description>Vibe Coders PH's daily AI and builder news drop, with sources and posters.</description>
   <language>en-PH</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:05:56 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:02:56 GMT</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Issue 219: It watches while it answers</title>
+    <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-219.md</link>
+    <guid isPermaLink="false">vcph-ai-news-drop-issue-219</guid>
+    <pubDate>Sat, 19 Dec 2026 01:02:56 GMT</pubDate>
+    <description>&lt;p&gt;Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-live-1-2"&gt;ChatGPT just learned to watch and talk at once&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlEbHo5RERWbXhqMzU1RGVjVW4tUTdERnBMd1V2cGNVQWZBTDRlV2RjR0NVMlRSa0UxZExqbnRXeXdRV3lETXZlalNsTmNUZ1ZZbEQ4bW0zZ1VGeWpvdGg3NWZSMFR4clFyMGo3MzNHTldjZ1F5N2FWSzhkbG1kMGtMa3hnazFocWZ1MTBDZFhfLWVjbzB1T0R3RWs4X3p1Q2xxYVNxOXZIWjZaRGhTVQ?oc=5"&gt;Maya puts cashless terminals in 2,400 Alfamart stores&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"&gt;Skydive voice control just landed on Windows&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"&gt;A new plugin taps your Codex session to run models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"&gt;Mistral bets cheap open-weight models can undercut China&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <media:content url="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-219.jpg" medium="image" type="image/jpeg" />
+  </item>
   <item>
     <title>Issue 218: Open weights just got chonky</title>
     <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-218.md</link>

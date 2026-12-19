@@ -4,6 +4,7 @@ Machine-readable: [feed.xml](feed.xml), [index.json](index.json), [latest.json](
 
 | Issue | Date | Hero |
 |---|---|---|
+| [#219](issues/issue-219.md) | 2026-12-19 | It watches while it answers |
 | [#218](issues/issue-218.md) | 2026-12-18 | Open weights just got chonky |
 | [#217](issues/issue-217.md) | 2026-12-17 | No more waiting your turn |
 | [#216](issues/issue-216.md) | 2026-12-16 | Copilot just got a wild new brain |
