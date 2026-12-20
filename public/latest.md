@@ -1,20 +1,20 @@
-# Issue 219: It watches while it answers
+# Issue 220: Safety lost the race
 
-Published 2026-12-19. Introducing GPT-Live-1.2 with full-duplex video
-Hero source: OpenAI News.
+Published 2026-12-20. Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race
+Hero source: The Decoder.
 
-![Issue 219 poster](../images/issue-219.jpg)
+![Issue 220 poster](../images/issue-220.jpg)
 
-Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks.
+Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4.
 
 ## Stories
 
-1. **ChatGPT just learned to watch and talk at once** - Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks. (OpenAI News) [source](https://openai.com/index/introducing-gpt-live-1-2)
-2. **Maya puts cashless terminals in 2,400 Alfamart stores** - That is 2,400 more places to pay by phone instead of digging for cash. Your convenience store run gets a small upgrade. (Fintech News Philippines) [source](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlEbHo5RERWbXhqMzU1RGVjVW4tUTdERnBMd1V2cGNVQWZBTDRlV2RjR0NVMlRSa0UxZExqbnRXeXdRV3lETXZlalNsTmNUZ1ZZbEQ4bW0zZ1VGeWpvdGg3NWZSMFR4clFyMGo3MzNHTldjZ1F5N2FWSzhkbG1kMGtMa3hnazFocWZ1MTBDZFhfLWVjbzB1T0R3RWs4X3p1Q2xxYVNxOXZIWjZaRGhTVQ?oc=5)
-3. **Skydive voice control just landed on Windows** - The hands-free mode from macOS is now on the Windows desktop app, and more ChatGPT plans can try it for a while. (The Verge AI) [source](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
-4. **A new plugin taps your Codex session to run models** - Simon Willison fixed his plugin to tap your existing Codex or ChatGPT session, billing models to the subscription you already pay for. (Simon Willison) [source](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)
-5. **Mistral bets cheap open-weight models can undercut China** - Mistral's new open-weight models are not as strong as Chinese rivals, but the French lab says price makes up for it. (Wired AI) [source](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/)
+1. **Former staff say OpenAI and Anthropic bent safety rules** - Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4. (The Decoder) [source](https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/)
+2. **VinFast's Kinet e-moto lands in PH at P77,900** - VinFast's Kinet electric moto starts at P77,900 in the Philippines, but that price comes with a battery subscription. Read the fine print. (Newsbytes.ph) [source](https://newsbytes.ph/2026/12/19/vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900/?utm_source=rss&utm_medium=rss&utm_campaign=vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900)
+3. **Converge says the AI boom runs on pipes, not chatbots** - Converge's play: cloud computers so schools and businesses skip hardware costs, plus AI tools that answer questions faster. Pipes before hype. (Back End News) [source](https://backendnews.net/converge-sees-digital-infrastructure-as-key-to-ai-adoption/)
+4. **BPO jobs face a 2028 cliff. Upskilling is the lifeline** - The Philippine BPO sector is staring down a 2028 job drop, and the real gap is upskilling that never happened. (JournalArta) [source](https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0E2TlhOOW15QjFBNDJZaVp0d29rMEpQc1h4ZkMwSjBfcF9IWFUzQ3FJNmtoZVJRN1VsNUltQzkwb3plTzc2MVlkOFZET2dkNWo4eGFETThKNWdfcW54TC00T2NpaXpoQTBMSkIwRGRhNWFYT3hCMk9iSTNOc2w4OENIQWF0R00ycVE?oc=5)
+5. **OpenAI checked if researchers can still spot what Codex decides** - OpenAI tracked how often researchers could catch the decisions Codex makes while designing experiments. Oversight is the next benchmark. (OpenAI News) [source](https://openai.com/index/human-oversight-of-ai-research)
 
 ## Caption
 
-An AI can now see what you show it and answer out loud in real time. For anyone building apps, this changes what a support bot or tutor can be. You no longer type a question and wait; you hold up a broken part or a receipt and get a spoken answer while you are still holding it. That is a real shift for e-commerce chats, field service tools, and online tutoring. Pinoy builders should test this on messy real-world inputs, not demos, before shipping it to customers. Also in the drop: Maya's 2,400 Alfamart cashless terminals; Skydive voice control on Windows; a new Codex session plugin for LLM; Mistral's cheap open-weight bet. Sagot sa comments: Would you video-call an AI? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #OpenAI #TechPH #FilipinoTech
+Sworn declarations say OpenAI and Anthropic bent safety rules to win the AI race. Your eval checklist is doing the work their press release promised. If safety gets trimmed whenever a competitor ships, Pinoy builders should keep their own red-team pass. Anthropic reportedly tweaked its threat model right before Claude Opus 4 shipped. Nobody audits your stack but you, and that is the point. Also in the drop: VinFast Kinet P77,900; Converge cloud PCs; 2028 BPO cliff; OpenAI oversight test. Sagot sa comments: Would you trust them now, yes or no? 🌀 The Daily Drop · Jun 24 · Sources in the first comment. #VibeCodersPH #DailyDrop #TechPH

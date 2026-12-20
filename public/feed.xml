@@ -5,8 +5,16 @@
   <link>https://github.com/vibecodersph/vcph-ai-news-drop</link>
   <description>Vibe Coders PH's daily AI and builder news drop, with sources and posters.</description>
   <language>en-PH</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:02:56 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:03:15 GMT</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Issue 220: Safety lost the race</title>
+    <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-220.md</link>
+    <guid isPermaLink="false">vcph-ai-news-drop-issue-220</guid>
+    <pubDate>Sun, 20 Dec 2026 01:03:15 GMT</pubDate>
+    <description>&lt;p&gt;Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/"&gt;Former staff say OpenAI and Anthropic bent safety rules&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://newsbytes.ph/2026/12/19/vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900"&gt;VinFast's Kinet e-moto lands in PH at P77,900&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://backendnews.net/converge-sees-digital-infrastructure-as-key-to-ai-adoption/"&gt;Converge says the AI boom runs on pipes, not chatbots&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0E2TlhOOW15QjFBNDJZaVp0d29rMEpQc1h4ZkMwSjBfcF9IWFUzQ3FJNmtoZVJRN1VsNUltQzkwb3plTzc2MVlkOFZET2dkNWo4eGFETThKNWdfcW54TC00T2NpaXpoQTBMSkIwRGRhNWFYT3hCMk9iSTNOc2w4OENIQWF0R00ycVE?oc=5"&gt;BPO jobs face a 2028 cliff. Upskilling is the lifeline&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/human-oversight-of-ai-research"&gt;OpenAI checked if researchers can still spot what Codex decides&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <media:content url="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-220.jpg" medium="image" type="image/jpeg" />
+  </item>
   <item>
     <title>Issue 219: It watches while it answers</title>
     <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-219.md</link>

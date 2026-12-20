@@ -3,9 +3,75 @@
   "description": "Vibe Coders PH's daily AI and builder news drop.",
   "repo": "https://github.com/vibecodersph/vcph-ai-news-drop",
   "feed_url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml",
-  "last_updated": "2026-12-19",
-  "issue_count": 95,
+  "last_updated": "2026-12-20",
+  "issue_count": 96,
   "issues": [
+    {
+      "issue": 220,
+      "id": "37fb308db141ae64",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T01:03:15.352315+00:00",
+      "hero": {
+        "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+        "source": "The Decoder",
+        "cover_line": "Safety lost the race",
+        "blurb": "Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4."
+      },
+      "stories": [
+        {
+          "n": 1,
+          "headline": "Former staff say OpenAI and Anthropic bent safety rules",
+          "blurb": "Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4.",
+          "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+          "source": "The Decoder",
+          "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+          "published_at": "2026-12-19 12:31:48+00:00"
+        },
+        {
+          "n": 2,
+          "headline": "VinFast's Kinet e-moto lands in PH at P77,900",
+          "blurb": "VinFast's Kinet electric moto starts at P77,900 in the Philippines, but that price comes with a battery subscription. Read the fine print.",
+          "title": "VinFast debuts Kinet e-motorcycle in PH starting at P77,900",
+          "source": "Newsbytes.ph",
+          "link": "https://newsbytes.ph/2026/12/19/vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900/?utm_source=rss&utm_medium=rss&utm_campaign=vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900",
+          "published_at": "2026-12-19 12:36:00+00:00"
+        },
+        {
+          "n": 3,
+          "headline": "Converge says the AI boom runs on pipes, not chatbots",
+          "blurb": "Converge's play: cloud computers so schools and businesses skip hardware costs, plus AI tools that answer questions faster. Pipes before hype.",
+          "title": "Converge sees digital infrastructure as key to AI adoption",
+          "source": "Back End News",
+          "link": "https://backendnews.net/converge-sees-digital-infrastructure-as-key-to-ai-adoption/",
+          "published_at": "2026-12-20 00:41:45+00:00"
+        },
+        {
+          "n": 4,
+          "headline": "BPO jobs face a 2028 cliff. Upskilling is the lifeline",
+          "blurb": "The Philippine BPO sector is staring down a 2028 job drop, and the real gap is upskilling that never happened.",
+          "title": "Philippines Faces 2028 BPO Job Drop Over AI Upskilling Gap",
+          "source": "JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0E2TlhOOW15QjFBNDJZaVp0d29rMEpQc1h4ZkMwSjBfcF9IWFUzQ3FJNmtoZVJRN1VsNUltQzkwb3plTzc2MVlkOFZET2dkNWo4eGFETThKNWdfcW54TC00T2NpaXpoQTBMSkIwRGRhNWFYT3hCMk9iSTNOc2w4OENIQWF0R00ycVE?oc=5",
+          "published_at": "2026-12-18 10:45:00+00:00"
+        },
+        {
+          "n": 5,
+          "headline": "OpenAI checked if researchers can still spot what Codex decides",
+          "blurb": "OpenAI tracked how often researchers could catch the decisions Codex makes while designing experiments. Oversight is the next benchmark.",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "published_at": "2026-12-18 11:30:00+00:00"
+        }
+      ],
+      "caption": "Sworn declarations say OpenAI and Anthropic bent safety rules to win the AI race. Your eval checklist is doing the work their press release promised. If safety gets trimmed whenever a competitor ships, Pinoy builders should keep their own red-team pass. Anthropic reportedly tweaked its threat model right before Claude Opus 4 shipped. Nobody audits your stack but you, and that is the point. Also in the drop: VinFast Kinet P77,900; Converge cloud PCs; 2028 BPO cliff; OpenAI oversight test. Sagot sa comments: Would you trust them now, yes or no? 🌀 The Daily Drop · Jun 24 · Sources in the first comment. #VibeCodersPH #DailyDrop #TechPH",
+      "sources_intro": "Sources for today's drop:",
+      "image": {
+        "file": "images/issue-220.jpg",
+        "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-220.jpg"
+      },
+      "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-220.md"
+    },
     {
       "issue": 219,
       "id": "70d4fef65ca37874",

@@ -1,66 +1,66 @@
 {
-  "issue": 219,
-  "id": "70d4fef65ca37874",
-  "date": "2026-12-19",
-  "posted_at": "2026-12-19T01:02:56.810361+00:00",
+  "issue": 220,
+  "id": "37fb308db141ae64",
+  "date": "2026-12-20",
+  "posted_at": "2026-12-20T01:03:15.352315+00:00",
   "hero": {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "source": "OpenAI News",
-    "cover_line": "It watches while it answers",
-    "blurb": "Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks."
+    "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+    "source": "The Decoder",
+    "cover_line": "Safety lost the race",
+    "blurb": "Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4."
   },
   "stories": [
     {
       "n": 1,
-      "headline": "ChatGPT just learned to watch and talk at once",
-      "blurb": "Full-duplex video means the AI sees what you show it while answering out loud. A video call that never blinks.",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_at": "2026-12-18 08:00:00+00:00"
+      "headline": "Former staff say OpenAI and Anthropic bent safety rules",
+      "blurb": "Sworn declarations allege both labs loosened safety standards under race pressure, and Anthropic tweaked its threat model right before Opus 4.",
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "source": "The Decoder",
+      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "published_at": "2026-12-19 12:31:48+00:00"
     },
     {
       "n": 2,
-      "headline": "Maya puts cashless terminals in 2,400 Alfamart stores",
-      "blurb": "That is 2,400 more places to pay by phone instead of digging for cash. Your convenience store run gets a small upgrade.",
-      "title": "Maya Rolls Out Cashless Payment Terminals at 2,400 Alfamart Stores",
-      "source": "Fintech News Philippines",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlEbHo5RERWbXhqMzU1RGVjVW4tUTdERnBMd1V2cGNVQWZBTDRlV2RjR0NVMlRSa0UxZExqbnRXeXdRV3lETXZlalNsTmNUZ1ZZbEQ4bW0zZ1VGeWpvdGg3NWZSMFR4clFyMGo3MzNHTldjZ1F5N2FWSzhkbG1kMGtMa3hnazFocWZ1MTBDZFhfLWVjbzB1T0R3RWs4X3p1Q2xxYVNxOXZIWjZaRGhTVQ?oc=5",
-      "published_at": "2026-12-18 05:13:21+00:00"
+      "headline": "VinFast's Kinet e-moto lands in PH at P77,900",
+      "blurb": "VinFast's Kinet electric moto starts at P77,900 in the Philippines, but that price comes with a battery subscription. Read the fine print.",
+      "title": "VinFast debuts Kinet e-motorcycle in PH starting at P77,900",
+      "source": "Newsbytes.ph",
+      "link": "https://newsbytes.ph/2026/12/19/vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900/?utm_source=rss&utm_medium=rss&utm_campaign=vinfast-debuts-kinet-e-motorcycle-in-ph-starting-at-p77900",
+      "published_at": "2026-12-19 12:36:00+00:00"
     },
     {
       "n": 3,
-      "headline": "Skydive voice control just landed on Windows",
-      "blurb": "The hands-free mode from macOS is now on the Windows desktop app, and more ChatGPT plans can try it for a while.",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published_at": "2026-12-18 23:04:08+00:00"
+      "headline": "Converge says the AI boom runs on pipes, not chatbots",
+      "blurb": "Converge's play: cloud computers so schools and businesses skip hardware costs, plus AI tools that answer questions faster. Pipes before hype.",
+      "title": "Converge sees digital infrastructure as key to AI adoption",
+      "source": "Back End News",
+      "link": "https://backendnews.net/converge-sees-digital-infrastructure-as-key-to-ai-adoption/",
+      "published_at": "2026-12-20 00:41:45+00:00"
     },
     {
       "n": 4,
-      "headline": "A new plugin taps your Codex session to run models",
-      "blurb": "Simon Willison fixed his plugin to tap your existing Codex or ChatGPT session, billing models to the subscription you already pay for.",
-      "title": "llm-openai-via-codex 0.1a1",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "published_at": "2026-12-18 07:10:13+00:00"
+      "headline": "BPO jobs face a 2028 cliff. Upskilling is the lifeline",
+      "blurb": "The Philippine BPO sector is staring down a 2028 job drop, and the real gap is upskilling that never happened.",
+      "title": "Philippines Faces 2028 BPO Job Drop Over AI Upskilling Gap",
+      "source": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0E2TlhOOW15QjFBNDJZaVp0d29rMEpQc1h4ZkMwSjBfcF9IWFUzQ3FJNmtoZVJRN1VsNUltQzkwb3plTzc2MVlkOFZET2dkNWo4eGFETThKNWdfcW54TC00T2NpaXpoQTBMSkIwRGRhNWFYT3hCMk9iSTNOc2w4OENIQWF0R00ycVE?oc=5",
+      "published_at": "2026-12-18 10:45:00+00:00"
     },
     {
       "n": 5,
-      "headline": "Mistral bets cheap open-weight models can undercut China",
-      "blurb": "Mistral's new open-weight models are not as strong as Chinese rivals, but the French lab says price makes up for it.",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "source": "Wired AI",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "published_at": "2026-12-17 18:42:51+00:00"
+      "headline": "OpenAI checked if researchers can still spot what Codex decides",
+      "blurb": "OpenAI tracked how often researchers could catch the decisions Codex makes while designing experiments. Oversight is the next benchmark.",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18 11:30:00+00:00"
     }
   ],
-  "caption": "An AI can now see what you show it and answer out loud in real time. For anyone building apps, this changes what a support bot or tutor can be. You no longer type a question and wait; you hold up a broken part or a receipt and get a spoken answer while you are still holding it. That is a real shift for e-commerce chats, field service tools, and online tutoring. Pinoy builders should test this on messy real-world inputs, not demos, before shipping it to customers. Also in the drop: Maya's 2,400 Alfamart cashless terminals; Skydive voice control on Windows; a new Codex session plugin for LLM; Mistral's cheap open-weight bet. Sagot sa comments: Would you video-call an AI? 🌀 The Daily Drop · Jun 21 · Sources in the first comment. #VibeCodersPH #DailyDrop #OpenAI #TechPH #FilipinoTech",
+  "caption": "Sworn declarations say OpenAI and Anthropic bent safety rules to win the AI race. Your eval checklist is doing the work their press release promised. If safety gets trimmed whenever a competitor ships, Pinoy builders should keep their own red-team pass. Anthropic reportedly tweaked its threat model right before Claude Opus 4 shipped. Nobody audits your stack but you, and that is the point. Also in the drop: VinFast Kinet P77,900; Converge cloud PCs; 2028 BPO cliff; OpenAI oversight test. Sagot sa comments: Would you trust them now, yes or no? 🌀 The Daily Drop · Jun 24 · Sources in the first comment. #VibeCodersPH #DailyDrop #TechPH",
   "sources_intro": "Sources for today's drop:",
   "image": {
-    "file": "images/issue-219.jpg",
-    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-219.jpg"
+    "file": "images/issue-220.jpg",
+    "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-220.jpg"
   },
-  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-219.md"
+  "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-220.md"
 }
