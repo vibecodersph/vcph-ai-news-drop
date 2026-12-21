@@ -5,8 +5,16 @@
   <link>https://github.com/vibecodersph/vcph-ai-news-drop</link>
   <description>Vibe Coders PH's daily AI and builder news drop, with sources and posters.</description>
   <language>en-PH</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:03:15 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:03:50 GMT</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Issue 221: AI Labs Need to Pick a Side</title>
+    <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-221.md</link>
+    <guid isPermaLink="false">vcph-ai-news-drop-issue-221</guid>
+    <pubDate>Mon, 21 Dec 2026 01:03:50 GMT</pubDate>
+    <description>&lt;p&gt;Nadella wants security teams to get early access to new models and labs to sell defenses at compute cost.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"&gt;Microsoft CEO warns AI is tipping cyber fight to attackers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://unbox.ph/news/google-pay-philippines-december-2026/"&gt;Google Pay now has 15 PH banks and wallets&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxONmExemN4RE9ob1JkX3hwT2hHMFloY2hkczdyUFFCUXM2a3BvS0Rmby1MRVZ5VkVXSEg2Q0VKcVRYR1R3dHBVWUFiaFRYck5QSUpvcDEwZG9EcWhBN1RBNWV4cTRsV2oxUWdEX080UU9NSWx0YkxEM2RWVHlvUnFJZF9BRmFSOTN4bUVNLWw0RlVrenZRNnp3c1BB?oc=5"&gt;Recruiters: AI skills on your résumé are not enough&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.techmeme.com/261220/p18#a261220p18"&gt;Anthropic's pretraining block gets roasted for its own loophole&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/how-we-built-intelligent-ui"&gt;ChatGPT's new Intelligent UI is a look under OpenAI's hood&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <media:content url="https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-221.jpg" medium="image" type="image/jpeg" />
+  </item>
   <item>
     <title>Issue 220: Safety lost the race</title>
     <link>https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-220.md</link>

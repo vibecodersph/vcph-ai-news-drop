@@ -3,9 +3,75 @@
   "description": "Vibe Coders PH's daily AI and builder news drop.",
   "repo": "https://github.com/vibecodersph/vcph-ai-news-drop",
   "feed_url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/feed.xml",
-  "last_updated": "2026-12-20",
-  "issue_count": 96,
+  "last_updated": "2026-12-21",
+  "issue_count": 97,
   "issues": [
+    {
+      "issue": 221,
+      "id": "54080e33c9461665",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T01:03:50.390182+00:00",
+      "hero": {
+        "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+        "source": "The Decoder",
+        "cover_line": "AI Labs Need to Pick a Side",
+        "blurb": "Nadella wants security teams to get early access to new models and labs to sell defenses at compute cost."
+      },
+      "stories": [
+        {
+          "n": 1,
+          "headline": "Microsoft CEO warns AI is tipping cyber fight to attackers",
+          "blurb": "Nadella wants security teams to get early access to new models and labs to sell defenses at compute cost.",
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+          "source": "The Decoder",
+          "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+          "published_at": "2026-12-20 16:38:16+00:00"
+        },
+        {
+          "n": 2,
+          "headline": "Google Pay now has 15 PH banks and wallets",
+          "blurb": "Over a year after launch, BDO and BPI finally join the list, closing a big gap for local cardholders.",
+          "title": "Banks in the Philippines that support Google Pay (December 2026)",
+          "source": "Unbox.ph",
+          "link": "https://unbox.ph/news/google-pay-philippines-december-2026/",
+          "published_at": "2026-12-20 02:00:48+00:00"
+        },
+        {
+          "n": 3,
+          "headline": "Recruiters: AI skills on your résumé are not enough",
+          "blurb": "A recruiter says listing AI tools is not the same as proving you can use them. Show the work, not keywords.",
+          "title": "AI skills on résumés not a given in hiring-recruiter",
+          "source": "BusinessMirror",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmExemN4RE9ob1JkX3hwT2hHMFloY2hkczdyUFFCUXM2a3BvS0Rmby1MRVZ5VkVXSEg2Q0VKcVRYR1R3dHBVWUFiaFRYck5QSUpvcDEwZG9EcWhBN1RBNWV4cTRsV2oxUWdEX080UU9NSWx0YkxEM2RWVHlvUnFJZF9BRmFSOTN4bUVNLWw0RlVrenZRNnp3c1BB?oc=5",
+          "published_at": "2026-12-20 16:05:00+00:00"
+        },
+        {
+          "n": 4,
+          "headline": "Anthropic's pretraining block gets roasted for its own loophole",
+          "blurb": "Critics say the rule stifles competition and makes the world less safe while Anthropic's own models stay exempt.",
+          "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+          "source": "Techmeme",
+          "link": "https://www.techmeme.com/261220/p18#a261220p18",
+          "published_at": "2026-12-20 21:05:01+00:00"
+        },
+        {
+          "n": 5,
+          "headline": "ChatGPT's new Intelligent UI is a look under OpenAI's hood",
+          "blurb": "OpenAI explains how a new response format, server-side compiler, and client runtime turn ChatGPT answers into native renderers.",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "published_at": "2026-12-18 08:00:00+00:00"
+        }
+      ],
+      "caption": "Microsoft's CEO says AI favors attackers, and he wants labs to fix it. If you build anything that touches user data, this is your warning. Nadella wants security teams to get early access to new models and labs to sell defenses at compute cost. Bare minimum. Until defense ships with the model, every small team tests its locks against a machine that never sleeps. Also in the drop: Google Pay's 15 PH banks; AI résumé reality check; Anthropic backlash; ChatGPT's new UI. Sagot sa comments: Would you trust a lab to guard your app? 🌀 The Daily Drop · Dec 18 · Sources in the first comment. #VibeCodersPH #DailyDrop #AI #TechPH #FilipinoTech",
+      "sources_intro": "Sources for today's drop:",
+      "image": {
+        "file": "images/issue-221.jpg",
+        "url": "https://raw.githubusercontent.com/vibecodersph/vcph-ai-news-drop/main/public/images/issue-221.jpg"
+      },
+      "permalink": "https://github.com/vibecodersph/vcph-ai-news-drop/blob/main/public/issues/issue-221.md"
+    },
     {
       "issue": 220,
       "id": "37fb308db141ae64",

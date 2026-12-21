@@ -4,6 +4,7 @@ Machine-readable: [feed.xml](feed.xml), [index.json](index.json), [latest.json](
 
 | Issue | Date | Hero |
 |---|---|---|
+| [#221](issues/issue-221.md) | 2026-12-21 | AI Labs Need to Pick a Side |
 | [#220](issues/issue-220.md) | 2026-12-20 | Safety lost the race |
 | [#219](issues/issue-219.md) | 2026-12-19 | It watches while it answers |
 | [#218](issues/issue-218.md) | 2026-12-18 | Open weights just got chonky |
